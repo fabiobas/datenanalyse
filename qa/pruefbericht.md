@@ -361,3 +361,17 @@ Benennung bei mir: Summe "Fertigungskosten gesamt"; Einzelkostenart "Kostenart F
 Keine: genau 1 A4-Seite (PDF 1 Seite, 595x842 pt, PNG gesichtet), Calibri, alle Zahlen weiterhin identisch zu kennzahlen.json (geprüft: Umsatz, Jahre, Länder, Produkte, Marge −86.183 € / −22,1 %, 122,1 %, 746, neu 14.781 €/12.322 €).
 
 
+
+
+# Abschlussprüfung (dritter Durchlauf)
+
+Geprüfte Stände: Excel f417e69, Dashboard 53c9fd0, Präsentation b48d779, One-Pager 3fad4ca. Gemeldet werden nur Befunde ab mittel und Inkonsistenzen: keine.
+
+| Deliverable | PR | Freigabereif | Anmerkung |
+|---|---|---|---|
+| Excel | #5 | ja | 1.434 Kennzahlwerte nach Neuberechnung ohne Abweichung, keine Fehlerwerte, build.py und pruefe() laufen. Auffälligkeits-Text nutzt FIXED() und hängt von der Excel-Sprache ab (deutsches Excel zeigt korrekt). |
+| Dashboard | #4 | ja | KPIs, Filter, Konsole, 1440/390 px in Ordnung. Zulieferertabelle bewusst in Cent. |
+| Präsentation | #3 | ja | 8 Diagramme und Notizen stimmen; „Kostenart Fertigungsprozess“ einheitlich mit Excel. Untere Hälfte Folie 2/5/10 leer (Gestaltung, niedrig). |
+| One-Pager | #2 | ja | 1 A4-Seite, ≥ 11 pt, Zahlen stimmen. |
+
+Offen bleibt nur die fachliche Frage, ob 2027/2028 Plan- oder Istwerte sind (in allen Deliverables mit dem Standardsatz gekennzeichnet).
