@@ -1,0 +1,81 @@
+kunde_id,kunde,kundenklasse
+1,Washington DC Aerospace Systems Inc,B
+2,Dortmund Pharmaceuticals GmbH,B
+3,Hamburg Automotive Components GmbH & Co. KG,B
+4,Gwangju Electronics Manufacturing Ltd,C
+5,"Shenzhen Electronics Co., Ltd",B
+6,Munich Software Solutions GmbH,A
+7,"Guangdong Textiles Manufacturing Co., Ltd",A
+8,Suwon Construction Ltd,B
+9,Kolkata Chemicals Pvt. Ltd,B
+10,New York Software Solutions Inc,B
+11, Miaoli Aerospace Systems Ltd,C
+12,Tianjin Chemicals Ltd,C
+13,Hangzhou Renewable Energy Inc,A
+14,Bangalore Pharmaceuticals Pvt. Ltd,C
+15,Edinburgh Software Solutions Ltd,C
+16,Los Angeles Entertainment Group Inc,A
+17,Tainan Textiles Ltd,A
+18,Queretaro Electronics S.A. de C.V.,B
+19,Essen Construction Materials GmbH & Co. KG,C
+20, Wuhan Aerospace Systems Ltd,A
+21,Chengdu Logistics Inc,C
+22,Keelung Electronics Manufacturing Ltd,C
+23,Leon Chemicals S.A. de C.V.,A
+24,San Francisco Electronics Inc,C
+25,Monterrey Aerospace Systems S.A. de C.V.,C
+26,Goyang Aerospace Systems Ltd,A
+27,Shanghai Pharmaceuticals Corporation,B
+28,Ulsan Chemicals Ltd,B
+29,Delhi Automotive Parts Manufacturing Pvt. Ltd,B
+30,Mumbai Information Technology Solutions Pvt. Ltd,B
+31,Taipei Electronics Corporation Ltd,C
+32, Leipzig Textiles GmbH,B
+33, Sheffield Chemicals Ltd,A
+34,Boston Pharmaceuticals Inc,A
+35,Hyderabad Renewable Energy Solutions Pvt. Ltd,A
+36, Seongnam Logistics Ltd,B
+37,Manchester Electronics Ltd,B
+38,Atlanta Logistics Inc,A
+39,Ahmedabad Construction Pvt. Ltd,B
+40,Tijuana Medical Devices S.A. de C.V.,A
+41,Berliner Maschinenbau GmbH,C
+42,Pingtung Logistics Ltd,A
+43,Hsinchu Renewable Energy Ltd,A
+44,Stuttgart Medical Devices GmbH,B
+45,Liverpool Construction Ltd,A
+46,London Automotive Parts Ltd,B
+47,Newcastle upon Tyne Textiles Ltd,C
+48,Incheon Pharmaceuticals Ltd,A
+49,Houston Energy Solutions Inc,C
+50,Daegu Textiles Ltd,B
+51,Mexico City Automotive Assembly S.A. de C.V.,B
+52,"Nanjing Construction Materials Co., Ltd",C
+53,Guadalajara Electronics Manufacturing S.A. de C.V.,B
+54,Bristol Aerospace Engineering Ltd,A
+55,Surat Logistics Pvt. Ltd,A
+56,Taichung Pharmaceuticals Ltd,B
+57,Seoul Electronics Corporation Ltd,A
+58,Beijing Automotive Group Ltd,B
+59, Cancun Pharmaceuticals S.A. de C.V.,A
+60,Daejeon Renewable Energy Ltd,C
+61,Merida Logistics S.A. de C.V.,C
+62,Chiayi Construction Ltd,C
+63,Miami Construction Materials Inc,B
+64,Cologne Electronics GmbH,C
+65,Leeds Electronics Manufacturing Ltd,A
+66,Düsseldorf Aerospace Engineering GmbH,A
+67,Chicago Automotive Technologies Inc,C
+68,Busan Automotive Parts Ltd,B
+69,Chongqing Electronics Manufacturing Inc,B
+70, Jaipur Automotive Components Pvt. Ltd,C
+71,Puebla Textiles S.A. de C.V.,C
+72,Ciudad Juarez Renewable Energy S.A. de C.V.,C
+73,Kaohsiung Automotive Components Ltd,A
+74, Seattle Automotive Components Inc,C
+75,Glasgow Renewable Energy Ltd,A
+76,Birmingham Pharmaceuticals Ltd,B
+77,Pune Electronics Pvt. Ltd,B
+78,Chennai Textiles Pvt. Ltd,B
+79,Frankfurt Renewable Energy GmbH,A
+80,Taoyuan Chemicals Ltd,C

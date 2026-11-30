@@ -1,0 +1,16 @@
+produkt_id,bereich_id,produkt,listenpreis,beschreibung
+1,4,Wasserfiltration,159.95,"Wasserfiltration reinigt Wasser von Verunreinigungen wie Sedimenten und Bakterien, um sauberes Trinkwasser bereitzustellen und industrielle Prozesse zu unterstützen."
+2,1,Frontscheibenklebstoff,10.99,"Frontscheibenklebstoff ist ein spezieller Klebstoff zur Befestigung von Windschutzscheiben in Fahrzeugen, der eine dauerhafte und sichere Verbindung gewährleistet."
+3,1,Füllstoff,15.99,"Füllstoffe werden verwendet, um Materialien zu verstärken, Löcher zu füllen oder Oberflächen zu glätten, und finden Anwendung in Bauwesen, Reparaturen und Herstellungsprozessen."
+4,2,Werkzeugfolie,12.99,"Werkzeugfolie schützt Werkzeugoberflächen vor Verschleiß, Kratzern und Korrosion und erleichtert die Reinigung nach dem Gebrauch."
+5,5,Batteriekomponenten,75.99,"Batteriekomponenten sind Materialien, die in Batterien verwendet werden, um elektrische Energie zu speichern und umzuwandeln, wie Elektroden, Elektrolyte und Separatoren."
+6,1,Haftvermittler,59.99,"Haftvermittler verbessern die Haftung zwischen verschiedenen Materialien und werden in Klebstoffen, Beschichtungen und Druckfarben eingesetzt, um die Haltbarkeit und Zuverlässigkeit zu erhöhen."
+7,1,Thermische Isolation,49.99,"Thermische Isolation reduziert Wärmeverluste und -übertragungen in Gebäuden, Fahrzeugen und Industrieanlagen, um Energieeffizienz zu verbessern und Komfort zu bieten."
+8,6,Kabelschmiermittel,29.99,Kabelschmiermittel reduzieren die Reibung und erleichtern das Einziehen von Kabeln in Rohren oder Kanälen während der Installation und Wartung.
+9,3,Prozess-Filtration-Systeme,259.99,"Prozess-Filtration-Systeme entfernen Verunreinigungen aus Flüssigkeiten oder Gasen in industriellen Prozessen, um Produktqualität und Anlageneffizienz zu verbessern."
+10,2,Reflextransferfollie,199.99,"Reflextransferfolie wird verwendet, um Designs oder Informationen auf verschiedene Oberflächen zu übertragen, insbesondere für Werbung, Beschriftungen und Kennzeichnungen."
+11,7,Desinfektionsmittel,19.95,"Desinfektionsmittel töten Mikroorganismen ab und werden in medizinischen Einrichtungen, Lebensmittelverarbeitung, Haushalten und öffentlichen Bereichen zur Hygienekontrolle eingesetzt."
+12,6,Universalschmiermittel,5.99,"Universalschmiermittel bieten vielseitige Schmierung für verschiedene Anwendungen wie Scharniere, Schlösser, Werkzeuge und Maschinen, um Reibung zu reduzieren und Verschleiß zu verhindern."
+13,1,Konstruktionsklebstoff,13.95,"Konstruktionsklebstoffe bieten eine starke und dauerhafte Verbindung für strukturelle Anwendungen in Bauwesen, Automobilindustrie und Fertigung."
+14,3,Oberflächenschutz,39.95,"Oberflächenschutzmittel schützen Oberflächen vor Kratzern, Korrosion, UV-Strahlen und anderen Beschädigungen, um die Lebensdauer und Ästhetik von Produkten zu erhalten."
+15,7,Bodenreinigungspads,6.99,"Bodenreinigungspads sind spezielle Pads oder Scheuermittel, die zur Reinigung und Pflege von Böden in verschiedenen Umgebungen wie Haushalten, Büros und Gewerbebetrieben verwendet werden."
