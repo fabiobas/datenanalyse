@@ -1,0 +1,3039 @@
+{
+ "meta": {
+  "erzeugt": "30.11.2026",
+  "waehrung": "EUR",
+  "umsatzdefinition": "Spalte Gesamt-Investitionen der Rohdatei Umsatz.xlsx (Annahme: Nettoumsatz in EUR; siehe model/datenqualitaet.md, offene Frage 1)",
+  "zeitraum_von": 20270101,
+  "zeitraum_bis": 20281231,
+  "zeilen_umsatz": 1000
+ },
+ "gesamt": {
+  "umsatz": 390364.2427,
+  "menge": 28812,
+  "anzahl_buchungen": 1000,
+  "anzahl_kunden": 80,
+  "anzahl_produkte": 15,
+  "anzahl_staedte": 71,
+  "anzahl_zulieferer": 55,
+  "durchschnittsumsatz_je_kunde": 4879.553,
+  "durchschnittsumsatz_je_buchung": 390.3642,
+  "veraenderung_vorjahr_pct": 4.4775,
+  "letztes_jahr": 2028
+ },
+ "je_jahr": [
+  {
+   "zeitraum": 2027,
+   "umsatz": 190908.1558,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": 2028,
+   "umsatz": 199456.0869,
+   "vorjahr": 190908.1558,
+   "veraenderung_vorjahr_pct": 4.4775
+  }
+ ],
+ "je_quartal": [
+  {
+   "zeitraum": "2027-Q1",
+   "umsatz": 47675.6873,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-Q2",
+   "umsatz": 46035.5479,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-Q3",
+   "umsatz": 49764.835,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-Q4",
+   "umsatz": 47432.0856,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2028-Q1",
+   "umsatz": 49131.9679,
+   "vorjahr": 47675.6873,
+   "veraenderung_vorjahr_pct": 3.0546
+  },
+  {
+   "zeitraum": "2028-Q2",
+   "umsatz": 50949.531,
+   "vorjahr": 46035.5479,
+   "veraenderung_vorjahr_pct": 10.6743
+  },
+  {
+   "zeitraum": "2028-Q3",
+   "umsatz": 50878.4474,
+   "vorjahr": 49764.835,
+   "veraenderung_vorjahr_pct": 2.2377
+  },
+  {
+   "zeitraum": "2028-Q4",
+   "umsatz": 48496.1406,
+   "vorjahr": 47432.0856,
+   "veraenderung_vorjahr_pct": 2.2433
+  }
+ ],
+ "je_monat": [
+  {
+   "zeitraum": "2027-01",
+   "umsatz": 14005.9926,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-02",
+   "umsatz": 14235.9427,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-03",
+   "umsatz": 19433.752,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-04",
+   "umsatz": 11979.6046,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-05",
+   "umsatz": 17812.3647,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-06",
+   "umsatz": 16243.5786,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-07",
+   "umsatz": 18126.8867,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-08",
+   "umsatz": 16233.5807,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-09",
+   "umsatz": 15404.3676,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-10",
+   "umsatz": 16188.5606,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-11",
+   "umsatz": 15902.6437,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2027-12",
+   "umsatz": 15340.8813,
+   "vorjahr": null,
+   "veraenderung_vorjahr_pct": null
+  },
+  {
+   "zeitraum": "2028-01",
+   "umsatz": 11442.1681,
+   "vorjahr": 14005.9926,
+   "veraenderung_vorjahr_pct": -18.3052
+  },
+  {
+   "zeitraum": "2028-02",
+   "umsatz": 16046.0634,
+   "vorjahr": 14235.9427,
+   "veraenderung_vorjahr_pct": 12.7151
+  },
+  {
+   "zeitraum": "2028-03",
+   "umsatz": 21643.7364,
+   "vorjahr": 19433.752,
+   "veraenderung_vorjahr_pct": 11.3719
+  },
+  {
+   "zeitraum": "2028-04",
+   "umsatz": 18352.6095,
+   "vorjahr": 11979.6046,
+   "veraenderung_vorjahr_pct": 53.1988
+  },
+  {
+   "zeitraum": "2028-05",
+   "umsatz": 16140.0148,
+   "vorjahr": 17812.3647,
+   "veraenderung_vorjahr_pct": -9.3887
+  },
+  {
+   "zeitraum": "2028-06",
+   "umsatz": 16456.9067,
+   "vorjahr": 16243.5786,
+   "veraenderung_vorjahr_pct": 1.3133
+  },
+  {
+   "zeitraum": "2028-07",
+   "umsatz": 20110.7409,
+   "vorjahr": 18126.8867,
+   "veraenderung_vorjahr_pct": 10.9443
+  },
+  {
+   "zeitraum": "2028-08",
+   "umsatz": 18164.2096,
+   "vorjahr": 16233.5807,
+   "veraenderung_vorjahr_pct": 11.8928
+  },
+  {
+   "zeitraum": "2028-09",
+   "umsatz": 12603.4969,
+   "vorjahr": 15404.3676,
+   "veraenderung_vorjahr_pct": -18.1823
+  },
+  {
+   "zeitraum": "2028-10",
+   "umsatz": 17082.817,
+   "vorjahr": 16188.5606,
+   "veraenderung_vorjahr_pct": 5.524
+  },
+  {
+   "zeitraum": "2028-11",
+   "umsatz": 16602.484,
+   "vorjahr": 15902.6437,
+   "veraenderung_vorjahr_pct": 4.4008
+  },
+  {
+   "zeitraum": "2028-12",
+   "umsatz": 14810.8396,
+   "vorjahr": 15340.8813,
+   "veraenderung_vorjahr_pct": -3.4551
+  }
+ ],
+ "je_bereich": [
+  {
+   "bereich_id": 1,
+   "bereich": "Klebstoffe",
+   "umsatz": 118217.1134,
+   "menge": 9453,
+   "anzahl_buchungen": 320,
+   "anteil_pct": 30.2838
+  },
+  {
+   "bereich_id": 3,
+   "bereich": "Filtration",
+   "umsatz": 82250.793,
+   "menge": 1352,
+   "anzahl_buchungen": 148,
+   "anteil_pct": 21.0703
+  },
+  {
+   "bereich_id": 6,
+   "bereich": "Schmiermittel",
+   "umsatz": 49942.2314,
+   "menge": 7668,
+   "anzahl_buchungen": 139,
+   "anteil_pct": 12.7938
+  },
+  {
+   "bereich_id": 2,
+   "bereich": "Folien",
+   "umsatz": 49241.579,
+   "menge": 3570,
+   "anzahl_buchungen": 140,
+   "anteil_pct": 12.6143
+  },
+  {
+   "bereich_id": 7,
+   "bereich": "Reinigungssysteme",
+   "umsatz": 43635.4677,
+   "menge": 6068,
+   "anzahl_buchungen": 120,
+   "anteil_pct": 11.1781
+  },
+  {
+   "bereich_id": 4,
+   "bereich": "Wasserfiltration",
+   "umsatz": 24456.355,
+   "menge": 235,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.265
+  },
+  {
+   "bereich_id": 5,
+   "bereich": "Batteriesysteme",
+   "umsatz": 22620.7032,
+   "menge": 466,
+   "anzahl_buchungen": 63,
+   "anteil_pct": 5.7948
+  }
+ ],
+ "je_land": [
+  {
+   "land_id": 4,
+   "land": "Südkorea",
+   "umsatz": 108597.9543,
+   "menge": 7723,
+   "anzahl_buchungen": 285,
+   "anteil_pct": 27.8196
+  },
+  {
+   "land_id": 5,
+   "land": "USA",
+   "umsatz": 79897.4005,
+   "menge": 6220,
+   "anzahl_buchungen": 194,
+   "anteil_pct": 20.4674
+  },
+  {
+   "land_id": 6,
+   "land": "Deutschland",
+   "umsatz": 57520.9712,
+   "menge": 4401,
+   "anzahl_buchungen": 130,
+   "anteil_pct": 14.7352
+  },
+  {
+   "land_id": 2,
+   "land": "China",
+   "umsatz": 43932.4815,
+   "menge": 3124,
+   "anzahl_buchungen": 129,
+   "anteil_pct": 11.2542
+  },
+  {
+   "land_id": 7,
+   "land": "Mexiko",
+   "umsatz": 35731.8293,
+   "menge": 2522,
+   "anzahl_buchungen": 97,
+   "anteil_pct": 9.1535
+  },
+  {
+   "land_id": 8,
+   "land": "Vereinigtes Königreich",
+   "umsatz": 30891.1552,
+   "menge": 2270,
+   "anzahl_buchungen": 78,
+   "anteil_pct": 7.9134
+  },
+  {
+   "land_id": 3,
+   "land": "Indien",
+   "umsatz": 17307.4879,
+   "menge": 931,
+   "anzahl_buchungen": 42,
+   "anteil_pct": 4.4337
+  },
+  {
+   "land_id": 1,
+   "land": "Taiwan",
+   "umsatz": 16484.9628,
+   "menge": 1621,
+   "anzahl_buchungen": 45,
+   "anteil_pct": 4.223
+  }
+ ],
+ "je_stadt": [
+  {
+   "stadt_id": 18,
+   "stadt": "Hannover",
+   "land": "Deutschland",
+   "umsatz": 15420.7864,
+   "menge": 1167,
+   "anzahl_buchungen": 34,
+   "anteil_pct": 3.9504
+  },
+  {
+   "stadt_id": 40,
+   "stadt": "Nanjing",
+   "land": "China",
+   "umsatz": 11514.8821,
+   "menge": 881,
+   "anzahl_buchungen": 33,
+   "anteil_pct": 2.9498
+  },
+  {
+   "stadt_id": 33,
+   "stadt": "Dortmund",
+   "land": "Deutschland",
+   "umsatz": 11243.3273,
+   "menge": 748,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.8802
+  },
+  {
+   "stadt_id": 15,
+   "stadt": "Houston",
+   "land": "USA",
+   "umsatz": 11002.2518,
+   "menge": 823,
+   "anzahl_buchungen": 23,
+   "anteil_pct": 2.8185
+  },
+  {
+   "stadt_id": 21,
+   "stadt": "Portland",
+   "land": "USA",
+   "umsatz": 10261.5596,
+   "menge": 745,
+   "anzahl_buchungen": 25,
+   "anteil_pct": 2.6287
+  },
+  {
+   "stadt_id": 14,
+   "stadt": "Daegu",
+   "land": "Südkorea",
+   "umsatz": 9972.5164,
+   "menge": 446,
+   "anzahl_buchungen": 23,
+   "anteil_pct": 2.5547
+  },
+  {
+   "stadt_id": 58,
+   "stadt": "Jinan",
+   "land": "China",
+   "umsatz": 9206.3924,
+   "menge": 807,
+   "anzahl_buchungen": 30,
+   "anteil_pct": 2.3584
+  },
+  {
+   "stadt_id": 8,
+   "stadt": "Pune",
+   "land": "Indien",
+   "umsatz": 9135.8097,
+   "menge": 346,
+   "anzahl_buchungen": 19,
+   "anteil_pct": 2.3403
+  },
+  {
+   "stadt_id": 59,
+   "stadt": "Osan",
+   "land": "Südkorea",
+   "umsatz": 8893.4877,
+   "menge": 394,
+   "anzahl_buchungen": 19,
+   "anteil_pct": 2.2783
+  },
+  {
+   "stadt_id": 29,
+   "stadt": "Denver",
+   "land": "USA",
+   "umsatz": 8383.9268,
+   "menge": 705,
+   "anzahl_buchungen": 21,
+   "anteil_pct": 2.1477
+  },
+  {
+   "stadt_id": 19,
+   "stadt": "Daejeon",
+   "land": "Südkorea",
+   "umsatz": 8032.7793,
+   "menge": 774,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.0578
+  },
+  {
+   "stadt_id": 52,
+   "stadt": "Freiburg",
+   "land": "Deutschland",
+   "umsatz": 7750.1545,
+   "menge": 710,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.9854
+  },
+  {
+   "stadt_id": 24,
+   "stadt": "Detroit",
+   "land": "USA",
+   "umsatz": 7747.9244,
+   "menge": 630,
+   "anzahl_buchungen": 21,
+   "anteil_pct": 1.9848
+  },
+  {
+   "stadt_id": 50,
+   "stadt": "Leeds",
+   "land": "Vereinigtes Königreich",
+   "umsatz": 7498.0028,
+   "menge": 653,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.9208
+  },
+  {
+   "stadt_id": 16,
+   "stadt": "Puebla",
+   "land": "Mexiko",
+   "umsatz": 7398.08,
+   "menge": 543,
+   "anzahl_buchungen": 19,
+   "anteil_pct": 1.8952
+  },
+  {
+   "stadt_id": 64,
+   "stadt": "Naju",
+   "land": "Südkorea",
+   "umsatz": 7232.6534,
+   "menge": 565,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.8528
+  },
+  {
+   "stadt_id": 55,
+   "stadt": "Gimpo",
+   "land": "Südkorea",
+   "umsatz": 7158.8902,
+   "menge": 630,
+   "anzahl_buchungen": 21,
+   "anteil_pct": 1.8339
+  },
+  {
+   "stadt_id": 44,
+   "stadt": "Karlsruhe",
+   "land": "Deutschland",
+   "umsatz": 6725.6968,
+   "menge": 292,
+   "anzahl_buchungen": 15,
+   "anteil_pct": 1.7229
+  },
+  {
+   "stadt_id": 43,
+   "stadt": "Suncheon",
+   "land": "Südkorea",
+   "umsatz": 6694.1707,
+   "menge": 283,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.7149
+  },
+  {
+   "stadt_id": 25,
+   "stadt": "Veracruz",
+   "land": "Mexiko",
+   "umsatz": 6676.7537,
+   "menge": 382,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.7104
+  },
+  {
+   "stadt_id": 41,
+   "stadt": "San José",
+   "land": "USA",
+   "umsatz": 6397.5889,
+   "menge": 434,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.6389
+  },
+  {
+   "stadt_id": 9,
+   "stadt": "München",
+   "land": "Deutschland",
+   "umsatz": 6271.5833,
+   "menge": 443,
+   "anzahl_buchungen": 16,
+   "anteil_pct": 1.6066
+  },
+  {
+   "stadt_id": 22,
+   "stadt": "Manchester",
+   "land": "Vereinigtes Königreich",
+   "umsatz": 6105.7278,
+   "menge": 437,
+   "anzahl_buchungen": 16,
+   "anteil_pct": 1.5641
+  },
+  {
+   "stadt_id": 31,
+   "stadt": "Tianjin",
+   "land": "China",
+   "umsatz": 6013.152,
+   "menge": 422,
+   "anzahl_buchungen": 17,
+   "anteil_pct": 1.5404
+  },
+  {
+   "stadt_id": 49,
+   "stadt": "Pyeongtaek",
+   "land": "Südkorea",
+   "umsatz": 5996.4659,
+   "menge": 383,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.5361
+  },
+  {
+   "stadt_id": 26,
+   "stadt": "Gwangju",
+   "land": "Südkorea",
+   "umsatz": 5909.9596,
+   "menge": 277,
+   "anzahl_buchungen": 11,
+   "anteil_pct": 1.514
+  },
+  {
+   "stadt_id": 54,
+   "stadt": "Jackson",
+   "land": "USA",
+   "umsatz": 5845.3647,
+   "menge": 468,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.4974
+  },
+  {
+   "stadt_id": 36,
+   "stadt": "Bristol",
+   "land": "Vereinigtes Königreich",
+   "umsatz": 5805.9561,
+   "menge": 433,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.4873
+  },
+  {
+   "stadt_id": 38,
+   "stadt": "Chuncheon",
+   "land": "Südkorea",
+   "umsatz": 5723.85,
+   "menge": 653,
+   "anzahl_buchungen": 19,
+   "anteil_pct": 1.4663
+  },
+  {
+   "stadt_id": 37,
+   "stadt": "Gunpo",
+   "land": "Südkorea",
+   "umsatz": 5715.751,
+   "menge": 436,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.4642
+  },
+  {
+   "stadt_id": 46,
+   "stadt": "Asan",
+   "land": "Südkorea",
+   "umsatz": 5644.2421,
+   "menge": 540,
+   "anzahl_buchungen": 17,
+   "anteil_pct": 1.4459
+  },
+  {
+   "stadt_id": 51,
+   "stadt": "Orlando",
+   "land": "USA",
+   "umsatz": 5578.4229,
+   "menge": 447,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.429
+  },
+  {
+   "stadt_id": 62,
+   "stadt": "Paju",
+   "land": "Südkorea",
+   "umsatz": 5554.0524,
+   "menge": 289,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.4228
+  },
+  {
+   "stadt_id": 65,
+   "stadt": "Bremen",
+   "land": "Deutschland",
+   "umsatz": 5531.1019,
+   "menge": 541,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.4169
+  },
+  {
+   "stadt_id": 42,
+   "stadt": "Liverpool",
+   "land": "Vereinigtes Königreich",
+   "umsatz": 5384.8638,
+   "menge": 332,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.3794
+  },
+  {
+   "stadt_id": 4,
+   "stadt": "Agra",
+   "land": "Indien",
+   "umsatz": 5315.7117,
+   "menge": 443,
+   "anzahl_buchungen": 16,
+   "anteil_pct": 1.3617
+  },
+  {
+   "stadt_id": 53,
+   "stadt": "Mokpo",
+   "land": "Südkorea",
+   "umsatz": 5261.7214,
+   "menge": 490,
+   "anzahl_buchungen": 15,
+   "anteil_pct": 1.3479
+  },
+  {
+   "stadt_id": 67,
+   "stadt": "Fort Worth",
+   "land": "USA",
+   "umsatz": 5157.6726,
+   "menge": 380,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.3212
+  },
+  {
+   "stadt_id": 2,
+   "stadt": "Chiayi",
+   "land": "Taiwan",
+   "umsatz": 5129.0977,
+   "menge": 536,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.3139
+  },
+  {
+   "stadt_id": 5,
+   "stadt": "Incheon",
+   "land": "Südkorea",
+   "umsatz": 4778.718,
+   "menge": 356,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.2242
+  },
+  {
+   "stadt_id": 27,
+   "stadt": "Ulsan",
+   "land": "Südkorea",
+   "umsatz": 4691.0503,
+   "menge": 253,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.2017
+  },
+  {
+   "stadt_id": 20,
+   "stadt": "Taipeh",
+   "land": "Taiwan",
+   "umsatz": 4668.7121,
+   "menge": 497,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.196
+  },
+  {
+   "stadt_id": 60,
+   "stadt": "Leipzig",
+   "land": "Deutschland",
+   "umsatz": 4578.321,
+   "menge": 500,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 1.1728
+  },
+  {
+   "stadt_id": 56,
+   "stadt": "Guanajuato",
+   "land": "Mexiko",
+   "umsatz": 4504.3159,
+   "menge": 244,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.1539
+  },
+  {
+   "stadt_id": 30,
+   "stadt": "Gangneung",
+   "land": "Südkorea",
+   "umsatz": 4478.9239,
+   "menge": 314,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.1474
+  },
+  {
+   "stadt_id": 32,
+   "stadt": "Seogwipo",
+   "land": "Südkorea",
+   "umsatz": 4417.6658,
+   "menge": 431,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.1317
+  },
+  {
+   "stadt_id": 61,
+   "stadt": "Baton Rouge",
+   "land": "USA",
+   "umsatz": 4285.1018,
+   "menge": 423,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.0977
+  },
+  {
+   "stadt_id": 12,
+   "stadt": "London",
+   "land": "Vereinigtes Königreich",
+   "umsatz": 4078.5157,
+   "menge": 324,
+   "anzahl_buchungen": 11,
+   "anteil_pct": 1.0448
+  },
+  {
+   "stadt_id": 23,
+   "stadt": "Wuhan",
+   "land": "China",
+   "umsatz": 4059.1626,
+   "menge": 206,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 1.0398
+  },
+  {
+   "stadt_id": 47,
+   "stadt": "Honolulu",
+   "land": "USA",
+   "umsatz": 3973.7064,
+   "menge": 288,
+   "anzahl_buchungen": 9,
+   "anteil_pct": 1.0179
+  },
+  {
+   "stadt_id": 17,
+   "stadt": "Guangzhou",
+   "land": "China",
+   "umsatz": 3955.8915,
+   "menge": 193,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.0134
+  },
+  {
+   "stadt_id": 1,
+   "stadt": "Changhua",
+   "land": "Taiwan",
+   "umsatz": 3945.7289,
+   "menge": 264,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 1.0108
+  },
+  {
+   "stadt_id": 34,
+   "stadt": "Monterrey",
+   "land": "Mexiko",
+   "umsatz": 3776.4703,
+   "menge": 268,
+   "anzahl_buchungen": 11,
+   "anteil_pct": 0.9674
+  },
+  {
+   "stadt_id": 48,
+   "stadt": "Cancún",
+   "land": "Mexiko",
+   "umsatz": 3688.5846,
+   "menge": 361,
+   "anzahl_buchungen": 11,
+   "anteil_pct": 0.9449
+  },
+  {
+   "stadt_id": 39,
+   "stadt": "Ciudad Juárez",
+   "land": "Mexiko",
+   "umsatz": 3670.2433,
+   "menge": 276,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 0.9402
+  },
+  {
+   "stadt_id": 70,
+   "stadt": "Hartford",
+   "land": "USA",
+   "umsatz": 3656.1256,
+   "menge": 422,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 0.9366
+  },
+  {
+   "stadt_id": 35,
+   "stadt": "Richmond",
+   "land": "USA",
+   "umsatz": 3647.0137,
+   "menge": 272,
+   "anzahl_buchungen": 9,
+   "anteil_pct": 0.9343
+  },
+  {
+   "stadt_id": 63,
+   "stadt": "San Luis Potosi",
+   "land": "Mexiko",
+   "umsatz": 3591.6772,
+   "menge": 218,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 0.9201
+  },
+  {
+   "stadt_id": 11,
+   "stadt": "Miami",
+   "land": "USA",
+   "umsatz": 3509.6917,
+   "menge": 151,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.8991
+  },
+  {
+   "stadt_id": 13,
+   "stadt": "Shenzhen",
+   "land": "China",
+   "umsatz": 3129.0459,
+   "menge": 253,
+   "anzahl_buchungen": 9,
+   "anteil_pct": 0.8016
+  },
+  {
+   "stadt_id": 45,
+   "stadt": "Mumbai",
+   "land": "Indien",
+   "umsatz": 2855.9665,
+   "menge": 142,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.7316
+  },
+  {
+   "stadt_id": 57,
+   "stadt": "Kaohsiung",
+   "land": "Taiwan",
+   "umsatz": 2741.4241,
+   "menge": 324,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.7023
+  },
+  {
+   "stadt_id": 68,
+   "stadt": "Gimhae",
+   "land": "Südkorea",
+   "umsatz": 2441.0562,
+   "menge": 209,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.6253
+  },
+  {
+   "stadt_id": 6,
+   "stadt": "Chongqing",
+   "land": "China",
+   "umsatz": 2253.3552,
+   "menge": 112,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.5772
+  },
+  {
+   "stadt_id": 10,
+   "stadt": "Oaxaca",
+   "land": "Mexiko",
+   "umsatz": 2095.0563,
+   "menge": 115,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.5367
+  },
+  {
+   "stadt_id": 66,
+   "stadt": "Birmingham",
+   "land": "Vereinigtes Königreich",
+   "umsatz": 2018.089,
+   "menge": 91,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.517
+  },
+  {
+   "stadt_id": 28,
+   "stadt": "Dongguan",
+   "land": "China",
+   "umsatz": 2013.2723,
+   "menge": 117,
+   "anzahl_buchungen": 6,
+   "anteil_pct": 0.5157
+  },
+  {
+   "stadt_id": 69,
+   "stadt": "Luoyang",
+   "land": "China",
+   "umsatz": 1463.53,
+   "menge": 106,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.3749
+  },
+  {
+   "stadt_id": 7,
+   "stadt": "Seattle",
+   "land": "USA",
+   "umsatz": 451.0496,
+   "menge": 32,
+   "anzahl_buchungen": 1,
+   "anteil_pct": 0.1155
+  },
+  {
+   "stadt_id": 71,
+   "stadt": "Durango",
+   "land": "Mexiko",
+   "umsatz": 330.648,
+   "menge": 115,
+   "anzahl_buchungen": 1,
+   "anteil_pct": 0.0847
+  },
+  {
+   "stadt_id": 3,
+   "stadt": "Shanghai",
+   "land": "China",
+   "umsatz": 323.7975,
+   "menge": 27,
+   "anzahl_buchungen": 1,
+   "anteil_pct": 0.0829
+  }
+ ],
+ "je_produkt": [
+  {
+   "produkt_id": 9,
+   "produkt": "Prozess-Filtration-Systeme",
+   "bereich": "Filtration",
+   "umsatz": 56495.827,
+   "menge": 338,
+   "anzahl_buchungen": 74,
+   "anteil_pct": 14.4726
+  },
+  {
+   "produkt_id": 4,
+   "produkt": "Werkzeugfolie",
+   "bereich": "Folien",
+   "umsatz": 28352.6235,
+   "menge": 3415,
+   "anzahl_buchungen": 81,
+   "anteil_pct": 7.2631
+  },
+  {
+   "produkt_id": 2,
+   "produkt": "Frontscheibenklebstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 26353.4705,
+   "menge": 3618,
+   "anzahl_buchungen": 68,
+   "anteil_pct": 6.751
+  },
+  {
+   "produkt_id": 8,
+   "produkt": "Kabelschmiermittel",
+   "bereich": "Schmiermittel",
+   "umsatz": 25783.9025,
+   "menge": 1344,
+   "anzahl_buchungen": 69,
+   "anteil_pct": 6.6051
+  },
+  {
+   "produkt_id": 14,
+   "produkt": "Oberflächenschutz",
+   "bereich": "Filtration",
+   "umsatz": 25754.966,
+   "menge": 1014,
+   "anzahl_buchungen": 74,
+   "anteil_pct": 6.5977
+  },
+  {
+   "produkt_id": 7,
+   "produkt": "Thermische Isolation",
+   "bereich": "Klebstoffe",
+   "umsatz": 25076.9836,
+   "menge": 773,
+   "anzahl_buchungen": 68,
+   "anteil_pct": 6.424
+  },
+  {
+   "produkt_id": 1,
+   "produkt": "Wasserfiltration",
+   "bereich": "Wasserfiltration",
+   "umsatz": 24456.355,
+   "menge": 235,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.265
+  },
+  {
+   "produkt_id": 3,
+   "produkt": "Füllstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 24356.7675,
+   "menge": 2220,
+   "anzahl_buchungen": 61,
+   "anteil_pct": 6.2395
+  },
+  {
+   "produkt_id": 12,
+   "produkt": "Universalschmiermittel",
+   "bereich": "Schmiermittel",
+   "umsatz": 24158.3289,
+   "menge": 6324,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.1887
+  },
+  {
+   "produkt_id": 11,
+   "produkt": "Desinfektionsmittel",
+   "bereich": "Reinigungssysteme",
+   "umsatz": 23210.8275,
+   "menge": 1749,
+   "anzahl_buchungen": 63,
+   "anteil_pct": 5.9459
+  },
+  {
+   "produkt_id": 5,
+   "produkt": "Batteriekomponenten",
+   "bereich": "Batteriesysteme",
+   "umsatz": 22620.7032,
+   "menge": 466,
+   "anzahl_buchungen": 63,
+   "anteil_pct": 5.7948
+  },
+  {
+   "produkt_id": 6,
+   "produkt": "Haftvermittler",
+   "bereich": "Klebstoffe",
+   "umsatz": 22311.4808,
+   "menge": 596,
+   "anzahl_buchungen": 66,
+   "anteil_pct": 5.7156
+  },
+  {
+   "produkt_id": 10,
+   "produkt": "Reflextransferfollie",
+   "bereich": "Folien",
+   "umsatz": 20888.9555,
+   "menge": 155,
+   "anzahl_buchungen": 59,
+   "anteil_pct": 5.3511
+  },
+  {
+   "produkt_id": 15,
+   "produkt": "Bodenreinigungspads",
+   "bereich": "Reinigungssysteme",
+   "umsatz": 20424.6402,
+   "menge": 4319,
+   "anzahl_buchungen": 57,
+   "anteil_pct": 5.2322
+  },
+  {
+   "produkt_id": 13,
+   "produkt": "Konstruktionsklebstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 20118.411,
+   "menge": 2246,
+   "anzahl_buchungen": 57,
+   "anteil_pct": 5.1538
+  }
+ ],
+ "je_kunde": [
+  {
+   "kunde_id": 57,
+   "kunde": "Seoul Electronics Corporation Ltd",
+   "kundenklasse": "A",
+   "umsatz": 15144.9117,
+   "menge": 883,
+   "anzahl_buchungen": 40,
+   "anteil_pct": 3.8797
+  },
+  {
+   "kunde_id": 28,
+   "kunde": "Ulsan Chemicals Ltd",
+   "kundenklasse": "B",
+   "umsatz": 13068.1141,
+   "menge": 897,
+   "anzahl_buchungen": 35,
+   "anteil_pct": 3.3477
+  },
+  {
+   "kunde_id": 60,
+   "kunde": "Daejeon Renewable Energy Ltd",
+   "kundenklasse": "C",
+   "umsatz": 12816.4361,
+   "menge": 947,
+   "anzahl_buchungen": 36,
+   "anteil_pct": 3.2832
+  },
+  {
+   "kunde_id": 68,
+   "kunde": "Busan Automotive Parts Ltd",
+   "kundenklasse": "B",
+   "umsatz": 11551.5475,
+   "menge": 916,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.9592
+  },
+  {
+   "kunde_id": 19,
+   "kunde": "Essen Construction Materials GmbH & Co. KG",
+   "kundenklasse": "C",
+   "umsatz": 11103.9966,
+   "menge": 925,
+   "anzahl_buchungen": 23,
+   "anteil_pct": 2.8445
+  },
+  {
+   "kunde_id": 24,
+   "kunde": "San Francisco Electronics Inc",
+   "kundenklasse": "C",
+   "umsatz": 10557.229,
+   "menge": 613,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.7045
+  },
+  {
+   "kunde_id": 8,
+   "kunde": "Suwon Construction Ltd",
+   "kundenklasse": "B",
+   "umsatz": 10440.8863,
+   "menge": 679,
+   "anzahl_buchungen": 26,
+   "anteil_pct": 2.6747
+  },
+  {
+   "kunde_id": 38,
+   "kunde": "Atlanta Logistics Inc",
+   "kundenklasse": "A",
+   "umsatz": 10163.5472,
+   "menge": 584,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.6036
+  },
+  {
+   "kunde_id": 66,
+   "kunde": "Düsseldorf Aerospace Engineering GmbH",
+   "kundenklasse": "A",
+   "umsatz": 9787.4322,
+   "menge": 669,
+   "anzahl_buchungen": 21,
+   "anteil_pct": 2.5073
+  },
+  {
+   "kunde_id": 4,
+   "kunde": "Gwangju Electronics Manufacturing Ltd",
+   "kundenklasse": "C",
+   "umsatz": 9450.4908,
+   "menge": 779,
+   "anzahl_buchungen": 29,
+   "anteil_pct": 2.4209
+  },
+  {
+   "kunde_id": 50,
+   "kunde": "Daegu Textiles Ltd",
+   "kundenklasse": "B",
+   "umsatz": 9441.9051,
+   "menge": 656,
+   "anzahl_buchungen": 25,
+   "anteil_pct": 2.4187
+  },
+  {
+   "kunde_id": 48,
+   "kunde": "Incheon Pharmaceuticals Ltd",
+   "kundenklasse": "A",
+   "umsatz": 9436.3356,
+   "menge": 887,
+   "anzahl_buchungen": 30,
+   "anteil_pct": 2.4173
+  },
+  {
+   "kunde_id": 36,
+   "kunde": " Seongnam Logistics Ltd",
+   "kundenklasse": "B",
+   "umsatz": 9152.7382,
+   "menge": 643,
+   "anzahl_buchungen": 22,
+   "anteil_pct": 2.3447
+  },
+  {
+   "kunde_id": 67,
+   "kunde": "Chicago Automotive Technologies Inc",
+   "kundenklasse": "C",
+   "umsatz": 8936.4109,
+   "menge": 382,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 2.2892
+  },
+  {
+   "kunde_id": 74,
+   "kunde": " Seattle Automotive Components Inc",
+   "kundenklasse": "C",
+   "umsatz": 8899.1722,
+   "menge": 864,
+   "anzahl_buchungen": 21,
+   "anteil_pct": 2.2797
+  },
+  {
+   "kunde_id": 1,
+   "kunde": "Washington DC Aerospace Systems Inc",
+   "kundenklasse": "B",
+   "umsatz": 8667.4918,
+   "menge": 706,
+   "anzahl_buchungen": 22,
+   "anteil_pct": 2.2204
+  },
+  {
+   "kunde_id": 26,
+   "kunde": "Goyang Aerospace Systems Ltd",
+   "kundenklasse": "A",
+   "umsatz": 8094.5889,
+   "menge": 436,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 2.0736
+  },
+  {
+   "kunde_id": 16,
+   "kunde": "Los Angeles Entertainment Group Inc",
+   "kundenklasse": "A",
+   "umsatz": 7358.0943,
+   "menge": 530,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.8849
+  },
+  {
+   "kunde_id": 79,
+   "kunde": "Frankfurt Renewable Energy GmbH",
+   "kundenklasse": "A",
+   "umsatz": 7295.6984,
+   "menge": 570,
+   "anzahl_buchungen": 17,
+   "anteil_pct": 1.8689
+  },
+  {
+   "kunde_id": 34,
+   "kunde": "Boston Pharmaceuticals Inc",
+   "kundenklasse": "A",
+   "umsatz": 7291.4601,
+   "menge": 682,
+   "anzahl_buchungen": 17,
+   "anteil_pct": 1.8679
+  },
+  {
+   "kunde_id": 63,
+   "kunde": "Miami Construction Materials Inc",
+   "kundenklasse": "B",
+   "umsatz": 6945.0106,
+   "menge": 800,
+   "anzahl_buchungen": 20,
+   "anteil_pct": 1.7791
+  },
+  {
+   "kunde_id": 18,
+   "kunde": "Queretaro Electronics S.A. de C.V.",
+   "kundenklasse": "B",
+   "umsatz": 6387.9712,
+   "menge": 473,
+   "anzahl_buchungen": 16,
+   "anteil_pct": 1.6364
+  },
+  {
+   "kunde_id": 41,
+   "kunde": "Berliner Maschinenbau GmbH",
+   "kundenklasse": "C",
+   "umsatz": 6015.734,
+   "menge": 435,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.5411
+  },
+  {
+   "kunde_id": 27,
+   "kunde": "Shanghai Pharmaceuticals Corporation",
+   "kundenklasse": "B",
+   "umsatz": 5926.7606,
+   "menge": 405,
+   "anzahl_buchungen": 18,
+   "anteil_pct": 1.5183
+  },
+  {
+   "kunde_id": 3,
+   "kunde": "Hamburg Automotive Components GmbH & Co. KG",
+   "kundenklasse": "B",
+   "umsatz": 5895.7782,
+   "menge": 322,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.5103
+  },
+  {
+   "kunde_id": 10,
+   "kunde": "New York Software Solutions Inc",
+   "kundenklasse": "B",
+   "umsatz": 5696.874,
+   "menge": 562,
+   "anzahl_buchungen": 16,
+   "anteil_pct": 1.4594
+  },
+  {
+   "kunde_id": 76,
+   "kunde": "Birmingham Pharmaceuticals Ltd",
+   "kundenklasse": "B",
+   "umsatz": 5442.5995,
+   "menge": 348,
+   "anzahl_buchungen": 15,
+   "anteil_pct": 1.3942
+  },
+  {
+   "kunde_id": 49,
+   "kunde": "Houston Energy Solutions Inc",
+   "kundenklasse": "C",
+   "umsatz": 5382.1104,
+   "menge": 497,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.3787
+  },
+  {
+   "kunde_id": 7,
+   "kunde": "Guangdong Textiles Manufacturing Co., Ltd",
+   "kundenklasse": "A",
+   "umsatz": 5180.3795,
+   "menge": 475,
+   "anzahl_buchungen": 19,
+   "anteil_pct": 1.3271
+  },
+  {
+   "kunde_id": 23,
+   "kunde": "Leon Chemicals S.A. de C.V.",
+   "kundenklasse": "A",
+   "umsatz": 5062.7813,
+   "menge": 332,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.2969
+  },
+  {
+   "kunde_id": 6,
+   "kunde": "Munich Software Solutions GmbH",
+   "kundenklasse": "A",
+   "umsatz": 4945.4838,
+   "menge": 390,
+   "anzahl_buchungen": 14,
+   "anteil_pct": 1.2669
+  },
+  {
+   "kunde_id": 13,
+   "kunde": "Hangzhou Renewable Energy Inc",
+   "kundenklasse": "A",
+   "umsatz": 4776.0142,
+   "menge": 311,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.2235
+  },
+  {
+   "kunde_id": 59,
+   "kunde": " Cancun Pharmaceuticals S.A. de C.V.",
+   "kundenklasse": "A",
+   "umsatz": 4592.4518,
+   "menge": 263,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.1765
+  },
+  {
+   "kunde_id": 21,
+   "kunde": "Chengdu Logistics Inc",
+   "kundenklasse": "C",
+   "umsatz": 4582.4061,
+   "menge": 387,
+   "anzahl_buchungen": 13,
+   "anteil_pct": 1.1739
+  },
+  {
+   "kunde_id": 12,
+   "kunde": "Tianjin Chemicals Ltd",
+   "kundenklasse": "C",
+   "umsatz": 4461.1361,
+   "menge": 190,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.1428
+  },
+  {
+   "kunde_id": 20,
+   "kunde": " Wuhan Aerospace Systems Ltd",
+   "kundenklasse": "A",
+   "umsatz": 4195.7971,
+   "menge": 248,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 1.0748
+  },
+  {
+   "kunde_id": 2,
+   "kunde": "Dortmund Pharmaceuticals GmbH",
+   "kundenklasse": "B",
+   "umsatz": 4043.251,
+   "menge": 351,
+   "anzahl_buchungen": 9,
+   "anteil_pct": 1.0358
+  },
+  {
+   "kunde_id": 69,
+   "kunde": "Chongqing Electronics Manufacturing Inc",
+   "kundenklasse": "B",
+   "umsatz": 4035.546,
+   "menge": 246,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 1.0338
+  },
+  {
+   "kunde_id": 22,
+   "kunde": "Keelung Electronics Manufacturing Ltd",
+   "kundenklasse": "C",
+   "umsatz": 3962.4964,
+   "menge": 169,
+   "anzahl_buchungen": 9,
+   "anteil_pct": 1.0151
+  },
+  {
+   "kunde_id": 46,
+   "kunde": "London Automotive Parts Ltd",
+   "kundenklasse": "B",
+   "umsatz": 3936.6953,
+   "menge": 132,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 1.0085
+  },
+  {
+   "kunde_id": 72,
+   "kunde": "Ciudad Juarez Renewable Energy S.A. de C.V.",
+   "kundenklasse": "C",
+   "umsatz": 3867.2349,
+   "menge": 499,
+   "anzahl_buchungen": 12,
+   "anteil_pct": 0.9907
+  },
+  {
+   "kunde_id": 65,
+   "kunde": "Leeds Electronics Manufacturing Ltd",
+   "kundenklasse": "A",
+   "umsatz": 3819.3996,
+   "menge": 421,
+   "anzahl_buchungen": 9,
+   "anteil_pct": 0.9784
+  },
+  {
+   "kunde_id": 30,
+   "kunde": "Mumbai Information Technology Solutions Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 3791.0023,
+   "menge": 281,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 0.9711
+  },
+  {
+   "kunde_id": 15,
+   "kunde": "Edinburgh Software Solutions Ltd",
+   "kundenklasse": "C",
+   "umsatz": 3777.8118,
+   "menge": 345,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 0.9678
+  },
+  {
+   "kunde_id": 52,
+   "kunde": "Nanjing Construction Materials Co., Ltd",
+   "kundenklasse": "C",
+   "umsatz": 3701.176,
+   "menge": 259,
+   "anzahl_buchungen": 11,
+   "anteil_pct": 0.9481
+  },
+  {
+   "kunde_id": 77,
+   "kunde": "Pune Electronics Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 3586.8744,
+   "menge": 111,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.9189
+  },
+  {
+   "kunde_id": 58,
+   "kunde": "Beijing Automotive Group Ltd",
+   "kundenklasse": "B",
+   "umsatz": 3552.574,
+   "menge": 170,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 0.9101
+  },
+  {
+   "kunde_id": 5,
+   "kunde": "Shenzhen Electronics Co., Ltd",
+   "kundenklasse": "B",
+   "umsatz": 3520.6919,
+   "menge": 433,
+   "anzahl_buchungen": 11,
+   "anteil_pct": 0.9019
+  },
+  {
+   "kunde_id": 71,
+   "kunde": "Puebla Textiles S.A. de C.V.",
+   "kundenklasse": "C",
+   "umsatz": 3341.9749,
+   "menge": 155,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 0.8561
+  },
+  {
+   "kunde_id": 51,
+   "kunde": "Mexico City Automotive Assembly S.A. de C.V.",
+   "kundenklasse": "B",
+   "umsatz": 3334.4161,
+   "menge": 328,
+   "anzahl_buchungen": 10,
+   "anteil_pct": 0.8542
+  },
+  {
+   "kunde_id": 44,
+   "kunde": "Stuttgart Medical Devices GmbH",
+   "kundenklasse": "B",
+   "umsatz": 3227.188,
+   "menge": 259,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 0.8267
+  },
+  {
+   "kunde_id": 64,
+   "kunde": "Cologne Electronics GmbH",
+   "kundenklasse": "C",
+   "umsatz": 3175.7916,
+   "menge": 185,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 0.8135
+  },
+  {
+   "kunde_id": 53,
+   "kunde": "Guadalajara Electronics Manufacturing S.A. de C.V.",
+   "kundenklasse": "B",
+   "umsatz": 3022.9992,
+   "menge": 104,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 0.7744
+  },
+  {
+   "kunde_id": 25,
+   "kunde": "Monterrey Aerospace Systems S.A. de C.V.",
+   "kundenklasse": "C",
+   "umsatz": 2891.2958,
+   "menge": 131,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 0.7407
+  },
+  {
+   "kunde_id": 45,
+   "kunde": "Liverpool Construction Ltd",
+   "kundenklasse": "A",
+   "umsatz": 2730.8502,
+   "menge": 299,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.6996
+  },
+  {
+   "kunde_id": 33,
+   "kunde": " Sheffield Chemicals Ltd",
+   "kundenklasse": "A",
+   "umsatz": 2698.2694,
+   "menge": 330,
+   "anzahl_buchungen": 8,
+   "anteil_pct": 0.6912
+  },
+  {
+   "kunde_id": 75,
+   "kunde": "Glasgow Renewable Energy Ltd",
+   "kundenklasse": "A",
+   "umsatz": 2564.4025,
+   "menge": 138,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.6569
+  },
+  {
+   "kunde_id": 17,
+   "kunde": "Tainan Textiles Ltd",
+   "kundenklasse": "A",
+   "umsatz": 2544.5892,
+   "menge": 263,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.6518
+  },
+  {
+   "kunde_id": 9,
+   "kunde": "Kolkata Chemicals Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 2523.2307,
+   "menge": 71,
+   "anzahl_buchungen": 6,
+   "anteil_pct": 0.6464
+  },
+  {
+   "kunde_id": 37,
+   "kunde": "Manchester Electronics Ltd",
+   "kundenklasse": "B",
+   "umsatz": 2384.0598,
+   "menge": 105,
+   "anzahl_buchungen": 6,
+   "anteil_pct": 0.6107
+  },
+  {
+   "kunde_id": 35,
+   "kunde": "Hyderabad Renewable Energy Solutions Pvt. Ltd",
+   "kundenklasse": "A",
+   "umsatz": 2230.2265,
+   "menge": 147,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.5713
+  },
+  {
+   "kunde_id": 73,
+   "kunde": "Kaohsiung Automotive Components Ltd",
+   "kundenklasse": "A",
+   "umsatz": 2180.4872,
+   "menge": 295,
+   "anzahl_buchungen": 7,
+   "anteil_pct": 0.5586
+  },
+  {
+   "kunde_id": 47,
+   "kunde": "Newcastle upon Tyne Textiles Ltd",
+   "kundenklasse": "C",
+   "umsatz": 2177.0051,
+   "menge": 68,
+   "anzahl_buchungen": 6,
+   "anteil_pct": 0.5577
+  },
+  {
+   "kunde_id": 32,
+   "kunde": " Leipzig Textiles GmbH",
+   "kundenklasse": "B",
+   "umsatz": 2030.6174,
+   "menge": 295,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.5202
+  },
+  {
+   "kunde_id": 80,
+   "kunde": "Taoyuan Chemicals Ltd",
+   "kundenklasse": "C",
+   "umsatz": 2012.8353,
+   "menge": 132,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.5156
+  },
+  {
+   "kunde_id": 61,
+   "kunde": "Merida Logistics S.A. de C.V.",
+   "kundenklasse": "C",
+   "umsatz": 1841.1563,
+   "menge": 140,
+   "anzahl_buchungen": 6,
+   "anteil_pct": 0.4717
+  },
+  {
+   "kunde_id": 40,
+   "kunde": "Tijuana Medical Devices S.A. de C.V.",
+   "kundenklasse": "A",
+   "umsatz": 1389.5478,
+   "menge": 97,
+   "anzahl_buchungen": 5,
+   "anteil_pct": 0.356
+  },
+  {
+   "kunde_id": 54,
+   "kunde": "Bristol Aerospace Engineering Ltd",
+   "kundenklasse": "A",
+   "umsatz": 1360.062,
+   "menge": 84,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.3484
+  },
+  {
+   "kunde_id": 78,
+   "kunde": "Chennai Textiles Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 1357.058,
+   "menge": 85,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.3476
+  },
+  {
+   "kunde_id": 11,
+   "kunde": " Miaoli Aerospace Systems Ltd",
+   "kundenklasse": "C",
+   "umsatz": 1302.4438,
+   "menge": 172,
+   "anzahl_buchungen": 3,
+   "anteil_pct": 0.3336
+  },
+  {
+   "kunde_id": 70,
+   "kunde": " Jaipur Automotive Components Pvt. Ltd",
+   "kundenklasse": "C",
+   "umsatz": 1237.503,
+   "menge": 29,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.317
+  },
+  {
+   "kunde_id": 55,
+   "kunde": "Surat Logistics Pvt. Ltd",
+   "kundenklasse": "A",
+   "umsatz": 1082.5739,
+   "menge": 62,
+   "anzahl_buchungen": 3,
+   "anteil_pct": 0.2773
+  },
+  {
+   "kunde_id": 56,
+   "kunde": "Taichung Pharmaceuticals Ltd",
+   "kundenklasse": "B",
+   "umsatz": 1003.5417,
+   "menge": 76,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.2571
+  },
+  {
+   "kunde_id": 31,
+   "kunde": "Taipei Electronics Corporation Ltd",
+   "kundenklasse": "C",
+   "umsatz": 908.6194,
+   "menge": 196,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.2328
+  },
+  {
+   "kunde_id": 62,
+   "kunde": "Chiayi Construction Ltd",
+   "kundenklasse": "C",
+   "umsatz": 895.9818,
+   "menge": 78,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.2295
+  },
+  {
+   "kunde_id": 43,
+   "kunde": "Hsinchu Renewable Energy Ltd",
+   "kundenklasse": "A",
+   "umsatz": 848.722,
+   "menge": 104,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.2174
+  },
+  {
+   "kunde_id": 42,
+   "kunde": "Pingtung Logistics Ltd",
+   "kundenklasse": "A",
+   "umsatz": 825.246,
+   "menge": 136,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.2114
+  },
+  {
+   "kunde_id": 39,
+   "kunde": "Ahmedabad Construction Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 723.394,
+   "menge": 36,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.1853
+  },
+  {
+   "kunde_id": 14,
+   "kunde": "Bangalore Pharmaceuticals Pvt. Ltd",
+   "kundenklasse": "C",
+   "umsatz": 525.3078,
+   "menge": 62,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.1346
+  },
+  {
+   "kunde_id": 29,
+   "kunde": "Delhi Automotive Parts Manufacturing Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 250.3173,
+   "menge": 47,
+   "anzahl_buchungen": 1,
+   "anteil_pct": 0.0641
+  }
+ ],
+ "je_kundenklasse": [
+  {
+   "kundenklasse": "B",
+   "umsatz": 144941.1342,
+   "menge": 10537,
+   "anzahl_buchungen": 369,
+   "anteil_pct": 37.1297
+  },
+  {
+   "kundenklasse": "A",
+   "umsatz": 127599.3524,
+   "menge": 9636,
+   "anzahl_buchungen": 331,
+   "anteil_pct": 32.6873
+  },
+  {
+   "kundenklasse": "C",
+   "umsatz": 117823.7561,
+   "menge": 8639,
+   "anzahl_buchungen": 300,
+   "anteil_pct": 30.183
+  }
+ ],
+ "je_zulieferer": [
+  {
+   "zulieferer_id": 9,
+   "zulieferer": "Magyar Ipari Megoldások Kft.",
+   "umsatz": 12321.9999,
+   "fertigungskosten": 7845.9118,
+   "energiekosten": 1315.0357,
+   "gemeinkosten": 1415.4115,
+   "materialkosten": 1426.4058,
+   "qualitaetskosten": 1399.0089,
+   "instandhaltungskosten": 1379.0666,
+   "kosten_gesamt": 14780.8402,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 3
+  },
+  {
+   "zulieferer_id": 36,
+   "zulieferer": "Bangkok Manufacturing Technologies Ltd.",
+   "umsatz": 11245.9259,
+   "fertigungskosten": 7018.6789,
+   "energiekosten": 1225.2942,
+   "gemeinkosten": 1374.168,
+   "materialkosten": 1293.3636,
+   "qualitaetskosten": 1267.4351,
+   "instandhaltungskosten": 1286.4558,
+   "kosten_gesamt": 13465.3957,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 6
+  },
+  {
+   "zulieferer_id": 48,
+   "zulieferer": "Black Sea Engineering Co.",
+   "umsatz": 11159.0483,
+   "fertigungskosten": 7047.1447,
+   "energiekosten": 1425.5487,
+   "gemeinkosten": 1366.3896,
+   "materialkosten": 1383.9714,
+   "qualitaetskosten": 1345.9503,
+   "instandhaltungskosten": 1332.8837,
+   "kosten_gesamt": 13901.8884,
+   "zuliefererbewertung_vormaterial": 10,
+   "zuliefererbewertung_fremdmaterial": 10
+  },
+  {
+   "zulieferer_id": 35,
+   "zulieferer": "Shànghǎi Jīngmì Gōngchéng Yǒuxiàn Gōngsī",
+   "umsatz": 10871.8827,
+   "fertigungskosten": 6078.3413,
+   "energiekosten": 1113.3495,
+   "gemeinkosten": 1081.1243,
+   "materialkosten": 1044.4993,
+   "qualitaetskosten": 1054.0109,
+   "instandhaltungskosten": 1059.4487,
+   "kosten_gesamt": 11430.774,
+   "zuliefererbewertung_vormaterial": 6,
+   "zuliefererbewertung_fremdmaterial": 1
+  },
+  {
+   "zulieferer_id": 50,
+   "zulieferer": "Magyar Gyártástechnológiai Kft.",
+   "umsatz": 10443.8646,
+   "fertigungskosten": 6404.5771,
+   "energiekosten": 1239.5241,
+   "gemeinkosten": 1249.4869,
+   "materialkosten": 1248.736,
+   "qualitaetskosten": 1233.1116,
+   "instandhaltungskosten": 1234.966,
+   "kosten_gesamt": 12610.4017,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 18,
+   "zulieferer": "Deutsche Maschinenbau AG",
+   "umsatz": 9816.152,
+   "fertigungskosten": 6060.2878,
+   "energiekosten": 1056.5578,
+   "gemeinkosten": 1054.6021,
+   "materialkosten": 1058.3372,
+   "qualitaetskosten": 1027.7669,
+   "instandhaltungskosten": 1070.754,
+   "kosten_gesamt": 11328.3057,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 7
+  },
+  {
+   "zulieferer_id": 49,
+   "zulieferer": "Tecnología de Precisión Mexicana SA de CV",
+   "umsatz": 9299.1971,
+   "fertigungskosten": 5828.5186,
+   "energiekosten": 1196.0408,
+   "gemeinkosten": 1197.9422,
+   "materialkosten": 1164.9688,
+   "qualitaetskosten": 1177.3758,
+   "instandhaltungskosten": 1178.7406,
+   "kosten_gesamt": 11743.5869,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 42,
+   "zulieferer": "Zhōngguó Zhìzào Jìshù Yǒuxiàn Gōngsī",
+   "umsatz": 9206.9929,
+   "fertigungskosten": 5547.2688,
+   "energiekosten": 915.0276,
+   "gemeinkosten": 936.7464,
+   "materialkosten": 941.7983,
+   "qualitaetskosten": 919.6124,
+   "instandhaltungskosten": 957.0005,
+   "kosten_gesamt": 10217.454,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 1
+  },
+  {
+   "zulieferer_id": 34,
+   "zulieferer": "Thai Tiger Engineering Co., Ltd.",
+   "umsatz": 8655.0453,
+   "fertigungskosten": 6270.6992,
+   "energiekosten": 1123.3052,
+   "gemeinkosten": 1126.8099,
+   "materialkosten": 1184.4379,
+   "qualitaetskosten": 1152.2777,
+   "instandhaltungskosten": 1153.0429,
+   "kosten_gesamt": 12010.5728,
+   "zuliefererbewertung_vormaterial": 4,
+   "zuliefererbewertung_fremdmaterial": 7
+  },
+  {
+   "zulieferer_id": 28,
+   "zulieferer": "Maquinaria Maya SA de CV",
+   "umsatz": 8650.3327,
+   "fertigungskosten": 5445.3144,
+   "energiekosten": 1006.2726,
+   "gemeinkosten": 1030.7049,
+   "materialkosten": 1090.5391,
+   "qualitaetskosten": 1051.9673,
+   "instandhaltungskosten": 1031.5822,
+   "kosten_gesamt": 10656.3807,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 10
+  },
+  {
+   "zulieferer_id": 30,
+   "zulieferer": "Siam Industrial Solutions Co., Ltd.",
+   "umsatz": 8318.8974,
+   "fertigungskosten": 5155.2336,
+   "energiekosten": 1024.2146,
+   "gemeinkosten": 999.2834,
+   "materialkosten": 988.4021,
+   "qualitaetskosten": 1008.2181,
+   "instandhaltungskosten": 1009.1053,
+   "kosten_gesamt": 10184.4571,
+   "zuliefererbewertung_vormaterial": 6,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 4,
+   "zulieferer": "Magyar Gépipar Kft.",
+   "umsatz": 8278.3911,
+   "fertigungskosten": 4625.4374,
+   "energiekosten": 830.1442,
+   "gemeinkosten": 846.2157,
+   "materialkosten": 824.6316,
+   "qualitaetskosten": 886.3262,
+   "instandhaltungskosten": 828.319,
+   "kosten_gesamt": 8841.0742,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 14,
+   "zulieferer": "Carpathian Machineries Ltd.",
+   "umsatz": 8265.3784,
+   "fertigungskosten": 4717.0485,
+   "energiekosten": 931.8729,
+   "gemeinkosten": 954.1794,
+   "materialkosten": 871.242,
+   "qualitaetskosten": 894.4476,
+   "instandhaltungskosten": 911.2114,
+   "kosten_gesamt": 9280.0018,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 46,
+   "zulieferer": "Pacific Precision Engineering SAC",
+   "umsatz": 8264.3726,
+   "fertigungskosten": 6150.9862,
+   "energiekosten": 1036.5645,
+   "gemeinkosten": 1065.676,
+   "materialkosten": 1060.6483,
+   "qualitaetskosten": 1058.6485,
+   "instandhaltungskosten": 1041.4037,
+   "kosten_gesamt": 11413.9274,
+   "zuliefererbewertung_vormaterial": 1,
+   "zuliefererbewertung_fremdmaterial": 2
+  },
+  {
+   "zulieferer_id": 11,
+   "zulieferer": "Golden Elephant Electronics Co., Ltd.",
+   "umsatz": 8096.9639,
+   "fertigungskosten": 4769.5097,
+   "energiekosten": 801.492,
+   "gemeinkosten": 800.9003,
+   "materialkosten": 740.1367,
+   "qualitaetskosten": 777.6688,
+   "instandhaltungskosten": 786.3654,
+   "kosten_gesamt": 8676.0728,
+   "zuliefererbewertung_vormaterial": 5,
+   "zuliefererbewertung_fremdmaterial": 6
+  },
+  {
+   "zulieferer_id": 19,
+   "zulieferer": "Electrónica Mexicana SA de CV",
+   "umsatz": 8036.7465,
+   "fertigungskosten": 4797.3249,
+   "energiekosten": 882.3995,
+   "gemeinkosten": 908.5541,
+   "materialkosten": 887.8397,
+   "qualitaetskosten": 851.274,
+   "instandhaltungskosten": 894.3933,
+   "kosten_gesamt": 9221.7855,
+   "zuliefererbewertung_vormaterial": 5,
+   "zuliefererbewertung_fremdmaterial": 6
+  },
+  {
+   "zulieferer_id": 10,
+   "zulieferer": "Chángchéng Jīxiè Zhìzào Yǒuxiàn Gōngsī",
+   "umsatz": 7996.0283,
+   "fertigungskosten": 5393.2518,
+   "energiekosten": 1010.5249,
+   "gemeinkosten": 951.6971,
+   "materialkosten": 1024.6739,
+   "qualitaetskosten": 987.1704,
+   "instandhaltungskosten": 968.2074,
+   "kosten_gesamt": 10335.5255,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 37,
+   "zulieferer": "Bhāratīya Nikharatā Praudyōgikī Nijī Limiṭēḍ",
+   "umsatz": 7768.859,
+   "fertigungskosten": 4997.2662,
+   "energiekosten": 896.6488,
+   "gemeinkosten": 877.3836,
+   "materialkosten": 866.3917,
+   "qualitaetskosten": 853.745,
+   "instandhaltungskosten": 875.4982,
+   "kosten_gesamt": 9366.9335,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 5
+  },
+  {
+   "zulieferer_id": 13,
+   "zulieferer": "Budapesti Precíziós Műszaki Kft.",
+   "umsatz": 7724.979,
+   "fertigungskosten": 4747.1996,
+   "energiekosten": 901.5873,
+   "gemeinkosten": 943.8688,
+   "materialkosten": 883.1269,
+   "qualitaetskosten": 925.9616,
+   "instandhaltungskosten": 927.5614,
+   "kosten_gesamt": 9329.3056,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 10
+  },
+  {
+   "zulieferer_id": 40,
+   "zulieferer": "Han'guk Gigye San'op Jusikhoesa",
+   "umsatz": 7492.9225,
+   "fertigungskosten": 4866.0448,
+   "energiekosten": 818.1489,
+   "gemeinkosten": 781.813,
+   "materialkosten": 787.4078,
+   "qualitaetskosten": 834.9768,
+   "instandhaltungskosten": 785.1894,
+   "kosten_gesamt": 8873.5807,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 3
+  },
+  {
+   "zulieferer_id": 43,
+   "zulieferer": "Amazonian Industrial Solutions SAC",
+   "umsatz": 7424.0544,
+   "fertigungskosten": 4177.2615,
+   "energiekosten": 774.1609,
+   "gemeinkosten": 781.7655,
+   "materialkosten": 757.106,
+   "qualitaetskosten": 774.3524,
+   "instandhaltungskosten": 764.9032,
+   "kosten_gesamt": 8029.5495,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 10
+  },
+  {
+   "zulieferer_id": 47,
+   "zulieferer": "Peruvian Manufacturing Technologies SAC",
+   "umsatz": 7390.5168,
+   "fertigungskosten": 4829.6151,
+   "energiekosten": 869.9687,
+   "gemeinkosten": 859.8446,
+   "materialkosten": 858.0454,
+   "qualitaetskosten": 864.4906,
+   "instandhaltungskosten": 863.3213,
+   "kosten_gesamt": 9145.2857,
+   "zuliefererbewertung_vormaterial": 6,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 53,
+   "zulieferer": "Romanian Manufacturing Technologies Ltd.",
+   "umsatz": 7322.2558,
+   "fertigungskosten": 4527.5443,
+   "energiekosten": 744.8652,
+   "gemeinkosten": 754.4052,
+   "materialkosten": 772.1603,
+   "qualitaetskosten": 755.5307,
+   "instandhaltungskosten": 753.555,
+   "kosten_gesamt": 8308.0608,
+   "zuliefererbewertung_vormaterial": 1,
+   "zuliefererbewertung_fremdmaterial": 5
+  },
+  {
+   "zulieferer_id": 27,
+   "zulieferer": "Zhōngguó Gōngyè Jiějué Fāng'àn Yǒuxiàn Gōngsī",
+   "umsatz": 7258.2394,
+   "fertigungskosten": 4785.8229,
+   "energiekosten": 906.9596,
+   "gemeinkosten": 874.3258,
+   "materialkosten": 852.1321,
+   "qualitaetskosten": 862.068,
+   "instandhaltungskosten": 870.4297,
+   "kosten_gesamt": 9151.738,
+   "zuliefererbewertung_vormaterial": 4,
+   "zuliefererbewertung_fremdmaterial": 2
+  },
+  {
+   "zulieferer_id": 25,
+   "zulieferer": "Deutsche Präzisionstechnik GmbH",
+   "umsatz": 7199.5109,
+   "fertigungskosten": 4930.384,
+   "energiekosten": 829.0647,
+   "gemeinkosten": 749.4705,
+   "materialkosten": 789.1371,
+   "qualitaetskosten": 832.8063,
+   "instandhaltungskosten": 801.4455,
+   "kosten_gesamt": 8932.308,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 15,
+   "zulieferer": "Thai Precision Machineries Ltd.",
+   "umsatz": 7144.9564,
+   "fertigungskosten": 4988.5116,
+   "energiekosten": 839.6617,
+   "gemeinkosten": 921.5144,
+   "materialkosten": 882.3089,
+   "qualitaetskosten": 943.9499,
+   "instandhaltungskosten": 898.7171,
+   "kosten_gesamt": 9474.6637,
+   "zuliefererbewertung_vormaterial": 5,
+   "zuliefererbewertung_fremdmaterial": 7
+  },
+  {
+   "zulieferer_id": 17,
+   "zulieferer": "Deutsche Elektronik GmbH",
+   "umsatz": 7127.9617,
+   "fertigungskosten": 3592.9971,
+   "energiekosten": 755.1717,
+   "gemeinkosten": 749.065,
+   "materialkosten": 721.9689,
+   "qualitaetskosten": 793.4012,
+   "instandhaltungskosten": 756.7853,
+   "kosten_gesamt": 7369.3892,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 32,
+   "zulieferer": "Bhāratīya Mashīnarī Prāivēṭ Limiṭēḍ",
+   "umsatz": 6929.769,
+   "fertigungskosten": 5307.5644,
+   "energiekosten": 919.5203,
+   "gemeinkosten": 998.3022,
+   "materialkosten": 954.9194,
+   "qualitaetskosten": 954.1086,
+   "instandhaltungskosten": 959.6644,
+   "kosten_gesamt": 10094.0793,
+   "zuliefererbewertung_vormaterial": 2,
+   "zuliefererbewertung_fremdmaterial": 7
+  },
+  {
+   "zulieferer_id": 51,
+   "zulieferer": "Seoul Jeongmil Gonghang Jusikhoesa",
+   "umsatz": 6907.1354,
+   "fertigungskosten": 5439.1019,
+   "energiekosten": 934.5543,
+   "gemeinkosten": 848.9938,
+   "materialkosten": 864.7832,
+   "qualitaetskosten": 892.8385,
+   "instandhaltungskosten": 894.2413,
+   "kosten_gesamt": 9874.513,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 8
+  },
+  {
+   "zulieferer_id": 41,
+   "zulieferer": "American Manufacturing Technologies Inc.",
+   "umsatz": 6752.5013,
+   "fertigungskosten": 3681.2043,
+   "energiekosten": 593.7017,
+   "gemeinkosten": 576.825,
+   "materialkosten": 582.3748,
+   "qualitaetskosten": 545.5763,
+   "instandhaltungskosten": 588.7001,
+   "kosten_gesamt": 6568.382,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 5
+  },
+  {
+   "zulieferer_id": 54,
+   "zulieferer": "Han'guk Jejo Gusul Jusikhoesa",
+   "umsatz": 6711.3738,
+   "fertigungskosten": 4034.78,
+   "energiekosten": 723.2013,
+   "gemeinkosten": 733.7726,
+   "materialkosten": 763.0416,
+   "qualitaetskosten": 737.4291,
+   "instandhaltungskosten": 753.2953,
+   "kosten_gesamt": 7745.5198,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 39,
+   "zulieferer": "Deutsche Fertigungstechnologien GmbH",
+   "umsatz": 6709.4965,
+   "fertigungskosten": 4236.1672,
+   "energiekosten": 724.2369,
+   "gemeinkosten": 683.1978,
+   "materialkosten": 703.2668,
+   "qualitaetskosten": 730.0678,
+   "instandhaltungskosten": 726.6744,
+   "kosten_gesamt": 7803.611,
+   "zuliefererbewertung_vormaterial": 2,
+   "zuliefererbewertung_fremdmaterial": 8
+  },
+  {
+   "zulieferer_id": 21,
+   "zulieferer": "Polska Elektronika Sp. z o.o.",
+   "umsatz": 6583.1317,
+   "fertigungskosten": 4288.6688,
+   "energiekosten": 852.2657,
+   "gemeinkosten": 825.6101,
+   "materialkosten": 821.8688,
+   "qualitaetskosten": 798.021,
+   "instandhaltungskosten": 812.2235,
+   "kosten_gesamt": 8398.6579,
+   "zuliefererbewertung_vormaterial": 7,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 22,
+   "zulieferer": "Polski Przemysł Maszynowy Sp. z o.o.",
+   "umsatz": 6355.2989,
+   "fertigungskosten": 4187.068,
+   "energiekosten": 833.3604,
+   "gemeinkosten": 811.1913,
+   "materialkosten": 857.5996,
+   "qualitaetskosten": 822.8064,
+   "instandhaltungskosten": 841.7954,
+   "kosten_gesamt": 8353.8211,
+   "zuliefererbewertung_vormaterial": 7,
+   "zuliefererbewertung_fremdmaterial": 2
+  },
+  {
+   "zulieferer_id": 44,
+   "zulieferer": "Soluciones Industriales Mexicanas SA de CV",
+   "umsatz": 6183.9013,
+   "fertigungskosten": 3657.8781,
+   "energiekosten": 636.6286,
+   "gemeinkosten": 638.0118,
+   "materialkosten": 620.9997,
+   "qualitaetskosten": 649.0593,
+   "instandhaltungskosten": 623.2316,
+   "kosten_gesamt": 6825.809,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 3,
+   "zulieferer": "Magyar Elektronikai Kft.",
+   "umsatz": 6155.5019,
+   "fertigungskosten": 3939.5521,
+   "energiekosten": 823.2626,
+   "gemeinkosten": 869.4581,
+   "materialkosten": 855.3653,
+   "qualitaetskosten": 850.9221,
+   "instandhaltungskosten": 841.3542,
+   "kosten_gesamt": 8179.9143,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 10
+  },
+  {
+   "zulieferer_id": 2,
+   "zulieferer": "Andean Electronics SAC",
+   "umsatz": 6119.3995,
+   "fertigungskosten": 3335.6313,
+   "energiekosten": 600.6542,
+   "gemeinkosten": 621.6447,
+   "materialkosten": 590.6294,
+   "qualitaetskosten": 589.1884,
+   "instandhaltungskosten": 584.719,
+   "kosten_gesamt": 6322.4671,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 5
+  },
+  {
+   "zulieferer_id": 12,
+   "zulieferer": "US Industrial Solutions LLC",
+   "umsatz": 6099.7397,
+   "fertigungskosten": 4028.1448,
+   "energiekosten": 885.1219,
+   "gemeinkosten": 808.8929,
+   "materialkosten": 810.0281,
+   "qualitaetskosten": 894.4691,
+   "instandhaltungskosten": 877.7223,
+   "kosten_gesamt": 8304.3791,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 3
+  },
+  {
+   "zulieferer_id": 7,
+   "zulieferer": "American Electronics Inc.",
+   "umsatz": 6089.7513,
+   "fertigungskosten": 5042.8316,
+   "energiekosten": 906.8246,
+   "gemeinkosten": 900.3523,
+   "materialkosten": 926.3272,
+   "qualitaetskosten": 899.4313,
+   "instandhaltungskosten": 910.933,
+   "kosten_gesamt": 9586.7001,
+   "zuliefererbewertung_vormaterial": 6,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 55,
+   "zulieferer": "Polskie Technologie Produkcyjne Sp. z o.o.",
+   "umsatz": 6084.0963,
+   "fertigungskosten": 4461.4821,
+   "energiekosten": 742.3034,
+   "gemeinkosten": 735.2086,
+   "materialkosten": 764.4393,
+   "qualitaetskosten": 775.9164,
+   "instandhaltungskosten": 783.7575,
+   "kosten_gesamt": 8263.1073,
+   "zuliefererbewertung_vormaterial": 1,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 23,
+   "zulieferer": "Deutsche Industrielösungen GmbH",
+   "umsatz": 6068.3365,
+   "fertigungskosten": 4386.1453,
+   "energiekosten": 761.4172,
+   "gemeinkosten": 724.8686,
+   "materialkosten": 775.7526,
+   "qualitaetskosten": 714.2337,
+   "instandhaltungskosten": 747.9357,
+   "kosten_gesamt": 8110.3531,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 9
+  },
+  {
+   "zulieferer_id": 5,
+   "zulieferer": "Transylvania Elektronik GmbH",
+   "umsatz": 5999.5908,
+   "fertigungskosten": 4839.7289,
+   "energiekosten": 838.6635,
+   "gemeinkosten": 867.2839,
+   "materialkosten": 833.1027,
+   "qualitaetskosten": 877.2614,
+   "instandhaltungskosten": 862.7979,
+   "kosten_gesamt": 9118.8383,
+   "zuliefererbewertung_vormaterial": 7,
+   "zuliefererbewertung_fremdmaterial": 8
+  },
+  {
+   "zulieferer_id": 38,
+   "zulieferer": "Bhāratīya Utpādan Praudyōgikī Nijī Limiṭēḍ",
+   "umsatz": 5812.6168,
+   "fertigungskosten": 3386.8256,
+   "energiekosten": 545.9279,
+   "gemeinkosten": 531.7103,
+   "materialkosten": 590.8673,
+   "qualitaetskosten": 549.0232,
+   "instandhaltungskosten": 558.4177,
+   "kosten_gesamt": 6162.772,
+   "zuliefererbewertung_vormaterial": 5,
+   "zuliefererbewertung_fremdmaterial": 1
+  },
+  {
+   "zulieferer_id": 8,
+   "zulieferer": "New York Machinery Corporation",
+   "umsatz": 5624.3567,
+   "fertigungskosten": 3424.4409,
+   "energiekosten": 772.3261,
+   "gemeinkosten": 754.8577,
+   "materialkosten": 799.4003,
+   "qualitaetskosten": 780.1428,
+   "instandhaltungskosten": 778.7688,
+   "kosten_gesamt": 7309.9368,
+   "zuliefererbewertung_vormaterial": 1,
+   "zuliefererbewertung_fremdmaterial": 2
+  },
+  {
+   "zulieferer_id": 24,
+   "zulieferer": "Polskie Rozwiązania Przemysłowe Sp. z o.o.",
+   "umsatz": 5512.1441,
+   "fertigungskosten": 3330.6802,
+   "energiekosten": 605.8574,
+   "gemeinkosten": 590.5165,
+   "materialkosten": 606.6893,
+   "qualitaetskosten": 607.0875,
+   "instandhaltungskosten": 604.492,
+   "kosten_gesamt": 6345.3229,
+   "zuliefererbewertung_vormaterial": 7,
+   "zuliefererbewertung_fremdmaterial": 10
+  },
+  {
+   "zulieferer_id": 20,
+   "zulieferer": "Los Angeles Precision Engineering Inc.",
+   "umsatz": 5492.4221,
+   "fertigungskosten": 3640.1981,
+   "energiekosten": 617.7332,
+   "gemeinkosten": 621.8524,
+   "materialkosten": 609.2159,
+   "qualitaetskosten": 616.7202,
+   "instandhaltungskosten": 623.5155,
+   "kosten_gesamt": 6729.2352,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 3
+  },
+  {
+   "zulieferer_id": 6,
+   "zulieferer": "Zhōngguó Diànzǐ Zhìzào Yǒuxiàn Gōngsī",
+   "umsatz": 5453.6258,
+   "fertigungskosten": 3246.1463,
+   "energiekosten": 663.2489,
+   "gemeinkosten": 709.7991,
+   "materialkosten": 702.8294,
+   "qualitaetskosten": 674.025,
+   "instandhaltungskosten": 697.8597,
+   "kosten_gesamt": 6693.9083,
+   "zuliefererbewertung_vormaterial": 10,
+   "zuliefererbewertung_fremdmaterial": 1
+  },
+  {
+   "zulieferer_id": 29,
+   "zulieferer": "Danube Industrial Solutions Inc.",
+   "umsatz": 5408.3183,
+   "fertigungskosten": 3665.7447,
+   "energiekosten": 551.8418,
+   "gemeinkosten": 522.0567,
+   "materialkosten": 572.9854,
+   "qualitaetskosten": 551.3033,
+   "instandhaltungskosten": 566.8118,
+   "kosten_gesamt": 6430.7435,
+   "zuliefererbewertung_vormaterial": 6,
+   "zuliefererbewertung_fremdmaterial": 2
+  },
+  {
+   "zulieferer_id": 1,
+   "zulieferer": "Bhāratīya Ilēkṭrŏniks Nijī Limiṭēḍ",
+   "umsatz": 4968.4525,
+   "fertigungskosten": 3719.9803,
+   "energiekosten": 578.7992,
+   "gemeinkosten": 622.9747,
+   "materialkosten": 578.9023,
+   "qualitaetskosten": 627.2094,
+   "instandhaltungskosten": 606.6756,
+   "kosten_gesamt": 6734.5416,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 7
+  },
+  {
+   "zulieferer_id": 26,
+   "zulieferer": "Polska Technika Precyzyjna Sp. z o.o.",
+   "umsatz": 4860.8818,
+   "fertigungskosten": 2747.4061,
+   "energiekosten": 510.5234,
+   "gemeinkosten": 468.8886,
+   "materialkosten": 541.8021,
+   "qualitaetskosten": 497.4077,
+   "instandhaltungskosten": 505.7829,
+   "kosten_gesamt": 5271.8109,
+   "zuliefererbewertung_vormaterial": 6,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 45,
+   "zulieferer": "Daehanminguk San'op Sollusyeon Jusikhoesa",
+   "umsatz": 4735.9887,
+   "fertigungskosten": 2826.5127,
+   "energiekosten": 558.5913,
+   "gemeinkosten": 523.1029,
+   "materialkosten": 505.345,
+   "qualitaetskosten": 516.9176,
+   "instandhaltungskosten": 509.0256,
+   "kosten_gesamt": 5439.4951,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 3
+  },
+  {
+   "zulieferer_id": 33,
+   "zulieferer": "Bhāratīya Audyogik Samādhān Nijī Limiṭēḍ",
+   "umsatz": 3992.8139,
+   "fertigungskosten": 2653.2916,
+   "energiekosten": 484.5332,
+   "gemeinkosten": 474.9885,
+   "materialkosten": 484.3057,
+   "qualitaetskosten": 461.7456,
+   "instandhaltungskosten": 475.4163,
+   "kosten_gesamt": 5034.2811,
+   "zuliefererbewertung_vormaterial": 8,
+   "zuliefererbewertung_fremdmaterial": 7
+  },
+  {
+   "zulieferer_id": 31,
+   "zulieferer": "Daehan Jeonja San'op Jusikhoesa",
+   "umsatz": 3804.8979,
+   "fertigungskosten": 2420.5332,
+   "energiekosten": 435.7756,
+   "gemeinkosten": 429.8955,
+   "materialkosten": 435.6287,
+   "qualitaetskosten": 437.1622,
+   "instandhaltungskosten": 451.1817,
+   "kosten_gesamt": 4610.1771,
+   "zuliefererbewertung_vormaterial": 1,
+   "zuliefererbewertung_fremdmaterial": 4
+  },
+  {
+   "zulieferer_id": 16,
+   "zulieferer": "Inca Machineries SAC",
+   "umsatz": 3376.9061,
+   "fertigungskosten": 2405.0121,
+   "energiekosten": 332.9977,
+   "gemeinkosten": 357.3974,
+   "materialkosten": 331.0009,
+   "qualitaetskosten": 375.6621,
+   "instandhaltungskosten": 365.4758,
+   "kosten_gesamt": 4167.5461,
+   "zuliefererbewertung_vormaterial": 9,
+   "zuliefererbewertung_fremdmaterial": 2
+  },
+  {
+   "zulieferer_id": 52,
+   "zulieferer": "Tecnologías de Fabricación Mexicanas SA de CV",
+   "umsatz": 2790.3186,
+   "fertigungskosten": 2073.3563,
+   "energiekosten": 373.8667,
+   "gemeinkosten": 383.9847,
+   "materialkosten": 360.2228,
+   "qualitaetskosten": 411.3227,
+   "instandhaltungskosten": 385.3749,
+   "kosten_gesamt": 3988.1281,
+   "zuliefererbewertung_vormaterial": 3,
+   "zuliefererbewertung_fremdmaterial": 2
+  }
+ ],
+ "fertigung": {
+  "kosten": {
+   "fertigungskosten": 250004.2585,
+   "energiekosten": 45277.1458,
+   "gemeinkosten": 45288.9874,
+   "materialkosten": 45248.1105,
+   "qualitaetskosten": 45370.6116,
+   "instandhaltungskosten": 45358.1966,
+   "gesamt": 476547.3104
+  },
+  "durchschnitt_maschinenauslastung_pct": 84.919,
+  "durchschnitt_produktionsausschuss_pct": 10.37,
+  "kosten_in_pct_vom_umsatz": 122.0776
+ },
+ "top10_produkte": [
+  {
+   "produkt_id": 9,
+   "produkt": "Prozess-Filtration-Systeme",
+   "bereich": "Filtration",
+   "umsatz": 56495.827,
+   "menge": 338,
+   "anzahl_buchungen": 74,
+   "anteil_pct": 14.4726
+  },
+  {
+   "produkt_id": 4,
+   "produkt": "Werkzeugfolie",
+   "bereich": "Folien",
+   "umsatz": 28352.6235,
+   "menge": 3415,
+   "anzahl_buchungen": 81,
+   "anteil_pct": 7.2631
+  },
+  {
+   "produkt_id": 2,
+   "produkt": "Frontscheibenklebstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 26353.4705,
+   "menge": 3618,
+   "anzahl_buchungen": 68,
+   "anteil_pct": 6.751
+  },
+  {
+   "produkt_id": 8,
+   "produkt": "Kabelschmiermittel",
+   "bereich": "Schmiermittel",
+   "umsatz": 25783.9025,
+   "menge": 1344,
+   "anzahl_buchungen": 69,
+   "anteil_pct": 6.6051
+  },
+  {
+   "produkt_id": 14,
+   "produkt": "Oberflächenschutz",
+   "bereich": "Filtration",
+   "umsatz": 25754.966,
+   "menge": 1014,
+   "anzahl_buchungen": 74,
+   "anteil_pct": 6.5977
+  },
+  {
+   "produkt_id": 7,
+   "produkt": "Thermische Isolation",
+   "bereich": "Klebstoffe",
+   "umsatz": 25076.9836,
+   "menge": 773,
+   "anzahl_buchungen": 68,
+   "anteil_pct": 6.424
+  },
+  {
+   "produkt_id": 1,
+   "produkt": "Wasserfiltration",
+   "bereich": "Wasserfiltration",
+   "umsatz": 24456.355,
+   "menge": 235,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.265
+  },
+  {
+   "produkt_id": 3,
+   "produkt": "Füllstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 24356.7675,
+   "menge": 2220,
+   "anzahl_buchungen": 61,
+   "anteil_pct": 6.2395
+  },
+  {
+   "produkt_id": 12,
+   "produkt": "Universalschmiermittel",
+   "bereich": "Schmiermittel",
+   "umsatz": 24158.3289,
+   "menge": 6324,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.1887
+  },
+  {
+   "produkt_id": 11,
+   "produkt": "Desinfektionsmittel",
+   "bereich": "Reinigungssysteme",
+   "umsatz": 23210.8275,
+   "menge": 1749,
+   "anzahl_buchungen": 63,
+   "anteil_pct": 5.9459
+  }
+ ],
+ "flop10_produkte": [
+  {
+   "produkt_id": 13,
+   "produkt": "Konstruktionsklebstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 20118.411,
+   "menge": 2246,
+   "anzahl_buchungen": 57,
+   "anteil_pct": 5.1538
+  },
+  {
+   "produkt_id": 15,
+   "produkt": "Bodenreinigungspads",
+   "bereich": "Reinigungssysteme",
+   "umsatz": 20424.6402,
+   "menge": 4319,
+   "anzahl_buchungen": 57,
+   "anteil_pct": 5.2322
+  },
+  {
+   "produkt_id": 10,
+   "produkt": "Reflextransferfollie",
+   "bereich": "Folien",
+   "umsatz": 20888.9555,
+   "menge": 155,
+   "anzahl_buchungen": 59,
+   "anteil_pct": 5.3511
+  },
+  {
+   "produkt_id": 6,
+   "produkt": "Haftvermittler",
+   "bereich": "Klebstoffe",
+   "umsatz": 22311.4808,
+   "menge": 596,
+   "anzahl_buchungen": 66,
+   "anteil_pct": 5.7156
+  },
+  {
+   "produkt_id": 5,
+   "produkt": "Batteriekomponenten",
+   "bereich": "Batteriesysteme",
+   "umsatz": 22620.7032,
+   "menge": 466,
+   "anzahl_buchungen": 63,
+   "anteil_pct": 5.7948
+  },
+  {
+   "produkt_id": 11,
+   "produkt": "Desinfektionsmittel",
+   "bereich": "Reinigungssysteme",
+   "umsatz": 23210.8275,
+   "menge": 1749,
+   "anzahl_buchungen": 63,
+   "anteil_pct": 5.9459
+  },
+  {
+   "produkt_id": 12,
+   "produkt": "Universalschmiermittel",
+   "bereich": "Schmiermittel",
+   "umsatz": 24158.3289,
+   "menge": 6324,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.1887
+  },
+  {
+   "produkt_id": 3,
+   "produkt": "Füllstoff",
+   "bereich": "Klebstoffe",
+   "umsatz": 24356.7675,
+   "menge": 2220,
+   "anzahl_buchungen": 61,
+   "anteil_pct": 6.2395
+  },
+  {
+   "produkt_id": 1,
+   "produkt": "Wasserfiltration",
+   "bereich": "Wasserfiltration",
+   "umsatz": 24456.355,
+   "menge": 235,
+   "anzahl_buchungen": 70,
+   "anteil_pct": 6.265
+  },
+  {
+   "produkt_id": 7,
+   "produkt": "Thermische Isolation",
+   "bereich": "Klebstoffe",
+   "umsatz": 25076.9836,
+   "menge": 773,
+   "anzahl_buchungen": 68,
+   "anteil_pct": 6.424
+  }
+ ],
+ "top10_kunden": [
+  {
+   "kunde_id": 57,
+   "kunde": "Seoul Electronics Corporation Ltd",
+   "kundenklasse": "A",
+   "umsatz": 15144.9117,
+   "menge": 883,
+   "anzahl_buchungen": 40,
+   "anteil_pct": 3.8797
+  },
+  {
+   "kunde_id": 28,
+   "kunde": "Ulsan Chemicals Ltd",
+   "kundenklasse": "B",
+   "umsatz": 13068.1141,
+   "menge": 897,
+   "anzahl_buchungen": 35,
+   "anteil_pct": 3.3477
+  },
+  {
+   "kunde_id": 60,
+   "kunde": "Daejeon Renewable Energy Ltd",
+   "kundenklasse": "C",
+   "umsatz": 12816.4361,
+   "menge": 947,
+   "anzahl_buchungen": 36,
+   "anteil_pct": 3.2832
+  },
+  {
+   "kunde_id": 68,
+   "kunde": "Busan Automotive Parts Ltd",
+   "kundenklasse": "B",
+   "umsatz": 11551.5475,
+   "menge": 916,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.9592
+  },
+  {
+   "kunde_id": 19,
+   "kunde": "Essen Construction Materials GmbH & Co. KG",
+   "kundenklasse": "C",
+   "umsatz": 11103.9966,
+   "menge": 925,
+   "anzahl_buchungen": 23,
+   "anteil_pct": 2.8445
+  },
+  {
+   "kunde_id": 24,
+   "kunde": "San Francisco Electronics Inc",
+   "kundenklasse": "C",
+   "umsatz": 10557.229,
+   "menge": 613,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.7045
+  },
+  {
+   "kunde_id": 8,
+   "kunde": "Suwon Construction Ltd",
+   "kundenklasse": "B",
+   "umsatz": 10440.8863,
+   "menge": 679,
+   "anzahl_buchungen": 26,
+   "anteil_pct": 2.6747
+  },
+  {
+   "kunde_id": 38,
+   "kunde": "Atlanta Logistics Inc",
+   "kundenklasse": "A",
+   "umsatz": 10163.5472,
+   "menge": 584,
+   "anzahl_buchungen": 24,
+   "anteil_pct": 2.6036
+  },
+  {
+   "kunde_id": 66,
+   "kunde": "Düsseldorf Aerospace Engineering GmbH",
+   "kundenklasse": "A",
+   "umsatz": 9787.4322,
+   "menge": 669,
+   "anzahl_buchungen": 21,
+   "anteil_pct": 2.5073
+  },
+  {
+   "kunde_id": 4,
+   "kunde": "Gwangju Electronics Manufacturing Ltd",
+   "kundenklasse": "C",
+   "umsatz": 9450.4908,
+   "menge": 779,
+   "anzahl_buchungen": 29,
+   "anteil_pct": 2.4209
+  }
+ ],
+ "flop10_kunden": [
+  {
+   "kunde_id": 29,
+   "kunde": "Delhi Automotive Parts Manufacturing Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 250.3173,
+   "menge": 47,
+   "anzahl_buchungen": 1,
+   "anteil_pct": 0.0641
+  },
+  {
+   "kunde_id": 14,
+   "kunde": "Bangalore Pharmaceuticals Pvt. Ltd",
+   "kundenklasse": "C",
+   "umsatz": 525.3078,
+   "menge": 62,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.1346
+  },
+  {
+   "kunde_id": 39,
+   "kunde": "Ahmedabad Construction Pvt. Ltd",
+   "kundenklasse": "B",
+   "umsatz": 723.394,
+   "menge": 36,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.1853
+  },
+  {
+   "kunde_id": 42,
+   "kunde": "Pingtung Logistics Ltd",
+   "kundenklasse": "A",
+   "umsatz": 825.246,
+   "menge": 136,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.2114
+  },
+  {
+   "kunde_id": 43,
+   "kunde": "Hsinchu Renewable Energy Ltd",
+   "kundenklasse": "A",
+   "umsatz": 848.722,
+   "menge": 104,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.2174
+  },
+  {
+   "kunde_id": 62,
+   "kunde": "Chiayi Construction Ltd",
+   "kundenklasse": "C",
+   "umsatz": 895.9818,
+   "menge": 78,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.2295
+  },
+  {
+   "kunde_id": 31,
+   "kunde": "Taipei Electronics Corporation Ltd",
+   "kundenklasse": "C",
+   "umsatz": 908.6194,
+   "menge": 196,
+   "anzahl_buchungen": 2,
+   "anteil_pct": 0.2328
+  },
+  {
+   "kunde_id": 56,
+   "kunde": "Taichung Pharmaceuticals Ltd",
+   "kundenklasse": "B",
+   "umsatz": 1003.5417,
+   "menge": 76,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.2571
+  },
+  {
+   "kunde_id": 55,
+   "kunde": "Surat Logistics Pvt. Ltd",
+   "kundenklasse": "A",
+   "umsatz": 1082.5739,
+   "menge": 62,
+   "anzahl_buchungen": 3,
+   "anteil_pct": 0.2773
+  },
+  {
+   "kunde_id": 70,
+   "kunde": " Jaipur Automotive Components Pvt. Ltd",
+   "kundenklasse": "C",
+   "umsatz": 1237.503,
+   "menge": 29,
+   "anzahl_buchungen": 4,
+   "anteil_pct": 0.317
+  }
+ ],
+ "top3_produkte": [
+  "Prozess-Filtration-Systeme",
+  "Werkzeugfolie",
+  "Frontscheibenklebstoff"
+ ]
+}
