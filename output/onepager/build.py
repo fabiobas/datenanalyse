@@ -86,7 +86,7 @@ para(f'Umsatz netto in EUR · Zeitraum {fd(von)} bis {fd(bis)} · {zahl(g["anzah
 
 # KPI-Kacheln
 kpis = [('Umsatz gesamt', eur(g['umsatz'], 0)),
-        (f'Vorjahr ({g["letztes_jahr"]})', '+' + prozent(g['veraenderung_vorjahr_pct'])),
+        (f'zu {g["letztes_jahr"]-1}', '+' + prozent(g['veraenderung_vorjahr_pct'])),
         ('Kunden / Produkte', f'{zahl(g["anzahl_kunden"])} / {zahl(g["anzahl_produkte"])}'),
         ('Ø Umsatz je Kunde', eur(g['durchschnittsumsatz_je_kunde'], 0))]
 t = doc.add_table(rows=2, cols=4); t.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -137,7 +137,7 @@ heading('Auffälligkeiten')
 f = K['fertigung']
 items = [
     (f'Negative Marge: ', f'Die Fertigungskosten ({eur(f["kosten"]["gesamt"], 0)}) liegen bei {prozent(f["kosten_in_pct_vom_umsatz"])} des Umsatzes. '
-                          f'Die Marge beträgt\u00a0{eur(m["marge"], 0)} ({prozent(m["marge_pct_vom_umsatz"])}); '
+                          f'Die Marge beträgt\u00a0{eur(m["marge"], 0).replace('-', '\u2212')} ({prozent(m["marge_pct_vom_umsatz"]).replace('-', '\u2212')}); '
                           f'{zahl(m["buchungen_mit_negativer_marge"])} von {zahl(g["anzahl_buchungen"])} Buchungen sind defizitär.'),
     ('Fertigungsqualität: ', f'Ø Maschinenauslastung {prozent(f["durchschnitt_maschinenauslastung_pct"])}, '
                               f'Ø Produktionsausschuss {prozent(f["durchschnitt_produktionsausschuss_pct"])}.'),
