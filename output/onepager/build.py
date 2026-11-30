@@ -136,7 +136,7 @@ run(p, f'{bereich[0]["bereich"]} ({prozent(bereich[0]["anteil_pct"])}) und {bere
 heading('Auffälligkeiten')
 f = K['fertigung']
 items = [
-    (f'Negative Marge: ', f'Die Fertigungskosten ({eur(f["kosten"]["gesamt"], 0)}) liegen bei {prozent(f["kosten_in_pct_vom_umsatz"])} des Umsatzes. '
+    (f'Negative Marge: ', f'Die Fertigungskosten gesamt ({eur(f["kosten"]["gesamt"], 0)}) liegen bei {prozent(f["kosten_in_pct_vom_umsatz"])} des Umsatzes. '
                           f'Die Marge beträgt\u00a0{eur(m["marge"], 0).replace('-', '\u2212')} ({prozent(m["marge_pct_vom_umsatz"]).replace('-', '\u2212')}); '
                           f'{zahl(m["buchungen_mit_negativer_marge"])} von {zahl(g["anzahl_buchungen"])} Buchungen sind defizitär.'),
     ('Fertigungsqualität: ', f'Ø Maschinenauslastung {prozent(f["durchschnitt_maschinenauslastung_pct"])}, '
@@ -149,16 +149,27 @@ for b, txt in items:
     run(p, '•  ', bold=True, color=FARBEN['akzent']); run(p, b, bold=True); run(p, txt)
 
 # Empfehlung
+zt = max(K['je_zulieferer'], key=lambda x: x['kosten_gesamt'])
 heading('Empfehlung')
 p = para(after=2)
 run(p, 'Fertigungskosten und Preise prüfen, bevor weiter gewachsen wird: ', bold=True)
 run(p, f'Das Umsatzwachstum von {prozent(g["veraenderung_vorjahr_pct"])} hilft nicht, solange die Fertigungskosten den Umsatz übersteigen '
-       f'und {zahl(m["buchungen_mit_negativer_marge"])} Buchungen defizitär sind. Zuerst die Zulieferer mit dem höchsten Kostenanteil und die {bereich[0]["bereich"]}-Produkte analysieren.')
+       f'und {zahl(m["buchungen_mit_negativer_marge"])} Buchungen defizitär sind. Zuerst den Zulieferer mit den höchsten Kosten prüfen: {zt["zulieferer"]} verursacht {eur(zt["kosten_gesamt"], 0)} Fertigungskosten gesamt bei {eur(zt["umsatz"], 0)} Umsatz.')
 
 # Fußzeile
 p = para(before=8)
-run(p, 'Quelle: model/kennzahlen.json (Umsatz = Gesamt-Investitionen, netto, EUR; Fertigungskosten = Gesamtkosten je Buchung). '
-       'Beträge auf volle Euro gerundet.', MIN_PT, False, FARBEN['text_hell'])
+run(p, 'Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen. '
+       'Quelle: model/kennzahlen.json (Umsatz netto in EUR; Fertigungskosten gesamt = Gesamtkosten je Buchung). Beträge auf ganze Euro gerundet.', MIN_PT, False, FARBEN['text_hell'])
 
+from docx.shared import Pt as _Pt
+for _st in doc.styles.element.iter(qn('w:style')):
+    for _tag in ('w:sz', 'w:szCs'):
+        for _e in _st.iter(qn(_tag)):
+            if int(_e.get(qn('w:val'))) < MIN_PT * 2: _e.set(qn('w:val'), str(MIN_PT * 2))
+_dd = doc.styles.element.find(qn('w:docDefaults'))
+if _dd is not None:
+    for _tag in ('w:sz', 'w:szCs'):
+        for _e in _dd.iter(qn(_tag)):
+            if int(_e.get(qn('w:val'))) < MIN_PT * 2: _e.set(qn('w:val'), str(MIN_PT * 2))
 doc.save(OUT)
 print('geschrieben:', OUT)
