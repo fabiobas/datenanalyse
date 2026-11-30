@@ -249,3 +249,115 @@ Fix: Beim Deliverable-Abgleich entscheiden; falls zwei Nachkommastellen gewünsc
 
 ---
 
+
+
+# Nachprüfung (zweiter Durchlauf)
+
+Geprüfte Stände: Excel ae816f6, Dashboard d5facc4, Präsentation 0721722, One-Pager 7d49adf. Keine Regressionen bei Zahlen; Restbefunde je Deliverable:
+
+## excel
+
+# Nachprüfung Excel, Commit ae816f6
+
+Zahlen: Neuberechnung mit LibreOffice-UNO calculateAll(): 1.434 Kennzahlen-Werte gegen kennzahlen.json, 0 Abweichungen. Keine Fehlerwerte. Cache der Datei stimmt jetzt mit der Neuberechnung überein (0 Abweichungen über alle Blätter). Keine Regression bei Zahlen.
+
+| ID | Status | Anmerkung |
+|---|---|---|
+| E-01 | behoben | Berechnete Spalten haben korrekten Cache (umsatz!P2 = -135,59 €). |
+| E-02 | behoben (Annahme) | Commit-Text nennt Selbstprüfung gegen Neuberechnung; build.py nicht erneut ausgeführt, Prüfung der Wirksamkeit offen. Ergebnis (Cache = Neuberechnung) ist korrekt. |
+| E-03 | offen | Kennzahlen E331:I331 und A392:A396 weiterhin "Energie-kosten", "Gemein-kosten", "Material-kosten", "Qualitaets-kosten" (ae statt ä), "Instandhaltungs-kosten". Fix: ohne Bindestrich, "Qualitätskosten". |
+| E-04 | behoben | Summe heißt "Fertigungskosten gesamt" (A16, J331, A397, Info A14). Einzelposition heißt hier "Kostenart Fertigungsprozess" (D331, A391). Info B14 erklärt die Doppelbedeutung. Rest siehe N-01. |
+| E-05 | offen | A23 und Info B16 enthalten die Zahlen weiter als festen Text. |
+| E-06 | offen | Keine bedingte Formatierung in umsatz und Kennzahlen (negative Marge nicht rot). |
+| E-07 | teilweise | Prozent jetzt mit 2 Nachkommastellen, aber Formate uneinheitlich: 0.00% (Anteile, ohne Leerzeichen) und 0.00" %" (Auslastung/Ausschuss). Fix: ein Format mit Leerzeichen. |
+| E-08 | behoben | Satz wörtlich in Kennzahlen A2 und Info B13: "Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen." |
+| E-09 | offen | A72 "bereich_id" usw. weiterhin technische Köpfe. |
+| E-10 | offen | Info B9 enthält weiter "marge = umsatz - fertigungskosten_gesamt". |
+
+## Neue Befunde
+- N-01 (niedrig): Benennung der Einzelposition nicht ganz einheitlich: Info B14 sagt "Kosten Fertigungsprozess" und "Spalte fertigungskosten", Kennzahlen "Kostenart Fertigungsprozess". Datenblatt-Spalte fertigung.fertigungskosten und kennzahlen.json-Schlüssel "fertigungskosten" tragen den alten Namen (technisch, ggf. akzeptabel). Präsentation nutzt "Kostenart Fertigung": Abgleich nötig (Soll: ein gemeinsamer Name).
+- N-02 (niedrig): Info B8/B9 nennen weiter "bestätigt von Fabio" (aus json übernommen); prüfen, ob in ein Deliverable gehört.
+
+
+## dashboard
+
+# Nachprüfung Dashboard (Worktree d5facc4)
+
+Playwright/Chromium, 1440 und 390 px. Screenshots: scratchpad/n_1440.png, n_land.png, n_390.png.
+
+## Status D-01 bis D-07
+- D-01 behoben: kein horizontaler Seitenscroll mehr (scrollWidth 390 bei 390). Das Monatsdiagramm ist auf Mobil aber weiterhin klein (Achsenbeschriftung kaum lesbar); nur Restpunkt, niedrig.
+- D-02 behoben: Beschriftung steht auf Mobil über dem Balken, nichts abgeschnitten.
+- D-03 behoben: Satz steht wörtlich im Kopf und in der Fußzeile: "Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen."
+- D-04 behoben, mit neuer Regel: KPIs und Balkenlisten in ganzen Euro, % mit einer Nachkommastelle.
+- D-05 behoben: Fußzeile "Quelle: Vertriebsdaten (bereinigtes Datenmodell), Stand 30.11.2026".
+- D-06 behoben: Von später als Bis wird automatisch angepasst (Von folgt Bis, im Test Apr 2027, 29 Buchungen, 11.980 €). Kein Hinweis an den Nutzer, aber nachvollziehbar.
+- D-07 unverändert: Calibri laut stil.py gesetzt, im Testsystem nicht installiert (nicht prüfbar).
+
+## Neue Befunde
+- **N-01 (mittel), Tabelle Zulieferer:** Beträge weiterhin mit Cent (12.322,00 €, 14.780,84 €, −2.458,84 €), während KPIs und Balken ganze Euro zeigen. Fix: auch hier ganze Euro (Rundung dann ggf. Summenabweichung beachten).
+- **N-02 (mittel), Tabelle Zulieferer auf Mobil (390 px):** Die Spalten "Fertigungskosten gesamt" und "Marge" sind abgeschnitten (nur innerhalb der Tabelle scrollbar, kein Hinweis darauf). Fix: kompaktere Spalten, Spaltenkopf "Fert.-kosten gesamt", oder gestapelte Darstellung.
+- **N-03 (niedrig), Kachel Menge:** nicht betroffen von der Rundung (Stück), in Ordnung.
+- Anmerkung zu Rundung: Die Summe der gerundeten Balken kann um 1 € von der Kachel abweichen (nicht geprüft).
+
+## Neue Regeln
+- "Fertigungskosten gesamt" wird einheitlich verwendet: Banner, Legende, Tabellenkopf, Kostenvergleich. Eine Ausnahme: Untertitel des Monatsdiagramms und Tooltip nennen nur "Fertigungskosten" (Tooltip: "Fertigungskosten"), niedrig, besser "Fertigungskosten gesamt".
+- Einzelkostenart: Das Dashboard zeigt keine einzelne Kostenart, nur die "Summe der sechs Kostenarten je Buchung". Der Begriff "Kostenart" ist hier neutral und weder "Kostenart Fertigungsprozess" noch "Kostenart Fertigung". Einzelne Kostenarten kommen nicht vor, also kein Konflikt.
+
+## Regressionen
+Keine. Ungefiltert (nun gerundet) exakt zu kennzahlen.json: Umsatz 390.364 € (390.364,24), +4,5 % (4,4775), 80 Kunden, 15 Produkte, Ø je Kunde 4.880 € (4.879,55), Marge −86.183 € / −22,1 %, Fertigungskosten gesamt 476.547 €, 746 von 1.000 Buchungen. Filter plausibel (Batteriesysteme 22.621 €, Filtration 82.251 € mit 16,6 % positiver Marge und ausgeblendetem Banner, ab Jan 2028 199.456 €, Deutschland 43.932 €). Zurücksetzen führt zu den Ausgangswerten. Keine Konsolenfehler, keine externen Requests.
+
+
+## praesentation
+
+# Nachprüfung Präsentation (Commit 0721722, nur lesen)
+
+Benennung bei mir: Summe "Fertigungskosten gesamt"; Einzelkostenart "Kostenart Fertigung" (Folie 9, Diagramm und Text). Passt zur Regel.
+
+## Status P-01 bis P-12
+- P-01 behoben: Diagramm "Fertigungskosten gesamt", "Kostenart Fertigung", Definition als Fußnote auf Folie 9.
+- P-02 behoben: "Größte Anteile ... (Anteile am Gesamtumsatz)".
+- P-03 behoben: Plan/Ist-Satz steht wörtlich auf Folie 1, Folie 2 und in den Notizen von Folie 1. Auf Folien 3–9 steht er nicht, das ist nicht gefordert.
+- P-04 behoben: "je zwischen 45.248 € und 45.371 €" (stimmt mit JSON).
+- P-05 behoben: "… GmbH & Co. KG" vollständig.
+- P-06 behoben: Serien "Betrag in €" und "Kosten in €".
+- P-07 behoben: Titel Folien 2 und 6 brechen nicht mehr vor "%".
+- P-08 behoben: Alle 8 Diagramme haben das Format `#,##0 "€"`.
+- P-09 behoben: Ganze Euro, 1 Nachkommastelle, auch in Notizen (4,5 %, 190.908 €). Alle Rundungen gegen JSON stimmen.
+- P-10 behoben: Dateiverweise raus. Notiz Folie 8 nennt den kleinsten Kunden (250 €, stimmt mit JSON).
+- P-11 offen (niedrig, bewusst nicht umgesetzt): Untere Foliehälfte auf Folie 2, 5 und 10 bleibt leer.
+- P-12 behoben: "Kosten je Zulieferer prüfen und Abweichungen klären".
+
+## Regressionsprüfung
+- Zahlen: Alle Folientexte und Notizen stimmen mit kennzahlen.json. 8 Diagramme: Chart-Cache entspricht den eingebetteten Arbeitsmappen und dem JSON.
+- Rendering (LibreOffice): Kein Textüberlauf und keine Überlappung von Shapes.
+- Notizen: Auf allen 10 Folien vorhanden.
+
+## Neue kleine Befunde (niedrig)
+- N-01 Folie 3: Datenlabels mit "€" werden breiter und berühren im Rendering den benachbarten Balken (z. B. "47,676 €"). Fix: Labelschrift verkleinern, Balkenabstand erhöhen oder auf Labels ohne Einheit mit Achsentitel umstellen.
+- N-02 Folie 2: Der Plan/Ist-Satz steht in kleiner, orangefarbener Schrift (12–13 pt). Auf weißem Grund ist der Kontrast schwach (F18F01). Fix: Textfarbe dunkel setzen oder etwas größer machen.
+- N-03 Folie 10, Offene Punkte: Die Frage lautet "Sind die Daten 2027/2028 Plan- oder Istwerte?". Das ist eine andere Formulierung als der Standardsatz. Fix: Standardsatz wörtlich übernehmen (falls einheitliche Formulierung gewünscht).
+- Hinweis: Im LibreOffice-Rendering erscheinen Labels mit US-Tausendertrenner. In PowerPoint mit deutscher Spracheinstellung sollte es 1.234 € sein (nicht geprüft).
+
+
+## onepager
+
+# Nachprüfung One-Pager (Worktree 7d49adf)
+
+## Status OP-01 bis OP-07
+- OP-01 behoben: keine Stildefinition < 11 pt mehr; Runs 11/13/17/22 pt.
+- OP-02 NICHT behoben (niedrig): Tabelle hat tblLayout fixed, aber "Prozess-Filtration-Systeme" und "Seoul Electronics Corporation Ltd" brechen weiterhin um (Rendering LibreOffice). Fix: gridCol/Zellbreiten anpassen (Produktspalte ca. 7,0 cm, Land ca. 3,6 cm).
+- OP-03 behoben: Empfehlung belegt (Magyar Ipari Megoldások Kft.: 14.781 € Fertigungskosten gesamt bei 12.322 € Umsatz; stimmt mit je_zulieferer kosten_gesamt 14.780,84 / umsatz 12.322,00 überein und ist der Zulieferer mit den höchsten Kosten).
+- OP-04 behoben: Satz wörtlich "Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen." vorhanden.
+- OP-05 NICHT behoben (niedrig): Dokumentsprache weiterhin en-US (styles.xml). Fix: w:lang de-DE.
+- OP-06 NICHT behoben (niedrig): Quelle-Zeile nennt weiter "model/kennzahlen.json". Fix: lesbare Quellenangabe.
+- OP-07 erledigt: ganze Euro, 1 Nachkommastelle bei %, Hinweis "Beträge auf ganze Euro gerundet".
+
+## Neue Regeln
+- "Fertigungskosten gesamt" für die Summe: umgesetzt (Auffälligkeiten, Empfehlung, Quelle). Kleinigkeit (niedrig): im Fließtext der Empfehlung steht zweimal nur "Fertigungskosten" für die Summe ("Fertigungskosten und Preise prüfen", "solange die Fertigungskosten den Umsatz übersteigen"); streng nach Regel "Fertigungskosten gesamt".
+- Einzelkostenart: im One-Pager nicht vorhanden (keine Kostenart "Fertigungsprozess"/"Fertigung" genannt), nichts anzugleichen.
+
+## Regressionen
+Keine: genau 1 A4-Seite (PDF 1 Seite, 595x842 pt, PNG gesichtet), Calibri, alle Zahlen weiterhin identisch zu kennzahlen.json (geprüft: Umsatz, Jahre, Länder, Produkte, Marge −86.183 € / −22,1 %, 122,1 %, 746, neu 14.781 €/12.322 €).
+
+
