@@ -107,7 +107,7 @@ run(p, f'Die {zahl(g["anzahl_buchungen"])} Buchungen bringen im Schnitt {eur(g["
 heading('Wer treibt den Umsatz?')
 t = doc.add_table(rows=5, cols=4); borders(t, FARBEN['linie'])
 t.autofit = False
-widths = [Cm(4.6), Cm(2.6), Cm(6.0), Cm(2.6)]
+widths = [Cm(4.0), Cm(2.7), Cm(8.0), Cm(2.7)]
 hdr = ['Land', 'Umsatz', 'Produkt', 'Umsatz']
 for i, h in enumerate(hdr):
     shade(t.cell(0, i), FARBEN['primaer'])
@@ -122,6 +122,7 @@ cell_text(t.cell(4, 0), f"Bereich: {bereich[0]['bereich']}", bold=True)
 cell_text(t.cell(4, 1), prozent(bereich[0]['anteil_pct']), align=WD_ALIGN_PARAGRAPH.RIGHT, bold=True)
 cell_text(t.cell(4, 2), f"Kunde: {tk[0]['kunde']}", bold=True)
 cell_text(t.cell(4, 3), eur(tk[0]['umsatz'], 0), align=WD_ALIGN_PARAGRAPH.RIGHT, bold=True)
+for i, w in enumerate(widths): t.columns[i].width = w
 for row in t.rows:
     for i, w in enumerate(widths): row.cells[i].width = w
 
@@ -152,14 +153,14 @@ for b, txt in items:
 zt = max(K['je_zulieferer'], key=lambda x: x['kosten_gesamt'])
 heading('Empfehlung')
 p = para(after=2)
-run(p, 'Fertigungskosten und Preise prüfen, bevor weiter gewachsen wird: ', bold=True)
-run(p, f'Das Umsatzwachstum von {prozent(g["veraenderung_vorjahr_pct"])} hilft nicht, solange die Fertigungskosten den Umsatz übersteigen '
+run(p, 'Fertigungskosten gesamt und Preise prüfen, bevor weiter gewachsen wird: ', bold=True)
+run(p, f'Das Umsatzwachstum von {prozent(g["veraenderung_vorjahr_pct"])} hilft nicht, solange die Fertigungskosten gesamt den Umsatz übersteigen '
        f'und {zahl(m["buchungen_mit_negativer_marge"])} Buchungen defizitär sind. Zuerst den Zulieferer mit den höchsten Kosten prüfen: {zt["zulieferer"]} verursacht {eur(zt["kosten_gesamt"], 0)} Fertigungskosten gesamt bei {eur(zt["umsatz"], 0)} Umsatz.')
 
 # Fußzeile
 p = para(before=8)
 run(p, 'Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen. '
-       'Quelle: model/kennzahlen.json (Umsatz netto in EUR; Fertigungskosten gesamt = Gesamtkosten je Buchung). Beträge auf ganze Euro gerundet.', MIN_PT, False, FARBEN['text_hell'])
+       'Quelle: zentrale Kennzahlen-Quelle des Datenmodells (Umsatz netto in EUR; Fertigungskosten gesamt = Gesamtkosten je Buchung). Beträge auf ganze Euro gerundet.', MIN_PT, False, FARBEN['text_hell'])
 
 from docx.shared import Pt as _Pt
 for _st in doc.styles.element.iter(qn('w:style')):
@@ -171,5 +172,11 @@ if _dd is not None:
     for _tag in ('w:sz', 'w:szCs'):
         for _e in _dd.iter(qn(_tag)):
             if int(_e.get(qn('w:val'))) < MIN_PT * 2: _e.set(qn('w:val'), str(MIN_PT * 2))
+for _rpr in list(doc.styles.element.iter(qn('w:rPr'))):
+    if _rpr.getparent().tag in (qn('w:rPrDefault'), qn('w:style')) and _rpr.getparent().get(qn('w:styleId')) in (None, 'Normal'):
+        for _l in _rpr.findall(qn('w:lang')): _rpr.remove(_l)
+        _l = OxmlElement('w:lang'); _l.set(qn('w:val'), 'de-DE'); _l.set(qn('w:eastAsia'), 'de-DE'); _l.set(qn('w:bidi'), 'ar-SA'); _rpr.append(_l)
+for _r in doc.element.body.iter(qn('w:r')):
+    _rp = _r.get_or_add_rPr(); _l = OxmlElement('w:lang'); _l.set(qn('w:val'), 'de-DE'); _rp.append(_l)
 doc.save(OUT)
 print('geschrieben:', OUT)
