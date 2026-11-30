@@ -26,8 +26,8 @@ main{padding:16px 24px 32px;max-width:1400px;margin:0 auto}
 .kpi.neg{border-top-color:var(--negativ)} .kpi.neg .w{color:var(--negativ)}
 .kpi.pos .w{color:var(--positiv)}
 .warn{margin:12px 0 0;padding:10px 14px;border-left:4px solid var(--negativ);background:#FDF0EE;border-radius:4px;font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px;margin-top:16px}
-.card{background:var(--hintergrund);border:1px solid var(--linie);border-radius:10px;padding:14px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:16px;margin-top:16px}
+.card{min-width:0;background:var(--hintergrund);border:1px solid var(--linie);border-radius:10px;padding:14px 16px}
 .card.breit{grid-column:1/-1}
 .card h2{margin:0 0 2px;font-size:16px;color:var(--primaer)}
 .card .u{font-size:12px;color:var(--text_hell);margin-bottom:10px}
@@ -41,19 +41,21 @@ th,td{padding:5px 8px;border-bottom:1px solid var(--linie);text-align:right}
 th:first-child,td:first-child{text-align:left}
 th{color:var(--text_hell);font-weight:600;font-size:12px}
 td.neg{color:var(--negativ)}
-svg{width:100%;height:auto;display:block}
+svg{width:100%;max-width:100%;height:auto;display:block}
+.tw{overflow-x:auto}
 svg text{font-family:inherit;fill:var(--text_hell);font-size:11px}
 .leg{display:flex;gap:14px;font-size:12px;color:var(--text_hell);margin-top:4px}
 .leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
 .leer{color:var(--text_hell);padding:20px 0;text-align:center}
 footer{padding:12px 24px;font-size:12px;color:var(--text_hell);text-align:center}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.bar{grid-template-columns:90px 1fr 80px}main,.filter,header{padding-left:12px;padding-right:12px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.bar{grid-template-columns:1fr 84px;row-gap:2px}.bar .n{grid-column:1/-1;white-space:normal}.bar .t{grid-column:1}.bar .v{grid-column:2}.kpi .w{font-size:22px}.filter select{min-width:0;width:100%}.filter label{flex:1 1 40%}main,.filter,header{padding-left:12px;padding-right:12px}}
 </style>
 </head>
 <body>
 <header>
   <h1>Vertriebs-Dashboard</h1>
   <p id="sub"></p>
+  <p>Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.</p>
 </header>
 <div class="filter" role="group" aria-label="Filter">
   <label>Von <select id="fVon"></select></label>
@@ -73,7 +75,7 @@ footer{padding:12px 24px;font-size:12px;color:var(--text_hell);text-align:center
     <section class="card"><h2>Top 10 Städte</h2><div class="u">nach Umsatz</div><div id="stadt"></div></section>
     <section class="card"><h2>Top 10 Produkte</h2><div class="u">nach Umsatz, Farbe = Bereich</div><div id="produkt"></div></section>
     <section class="card"><h2>Umsatz je Bereich</h2><div class="u">Sortiment: Produkt → Bereich</div><div id="bereich"></div></section>
-    <section class="card breit"><h2>Zulieferer</h2><div class="u">Top 10 nach Umsatz der zugeordneten Buchungen; Kosten = Fertigungskosten gesamt der Buchungen</div><div id="zul"></div></section>
+    <section class="card breit"><h2>Zulieferer</h2><div class="u">Top 10 nach Umsatz der zugeordneten Buchungen; Fertigungskosten gesamt der Buchungen</div><div id="zul"></div></section>
     <section class="card"><h2>Fertigungskosten im Verhältnis zum Umsatz</h2><div class="u">Gesamtkosten der Buchungen (Fertigung) gegenüber dem Umsatz im Filter</div><div id="kosten"></div></section>
   </div>
 </main>
@@ -138,8 +140,7 @@ function zeitChart(el,rows,m0,m1){
 function kpi(l,w,s,cls){return `<div class="kpi ${cls||''}"><div class="l">${l}</div><div class="w">${w}</div><div class="s">${s||''}</div></div>`;}
 
 function render(){
-  if(S.von>S.bis){const t=S.von;S.von=S.bis;S.bis=t;}
-  const rows=R.filter(r=>filt(r,S.von,S.bis));
+    const rows=R.filter(r=>filt(r,S.von,S.bis));
   const umsatz=summe(rows,I.umsatz),kosten=summe(rows,I.kosten),marge=umsatz-kosten;
   const kunden=new Set(rows.map(r=>r[I.kunde])).size,prods=new Set(rows.map(r=>r[I.produkt])).size;
   const negB=rows.filter(r=>r[I.umsatz]-r[I.kosten]<0).length;
@@ -152,14 +153,14 @@ function render(){
     if(prev>0){vj=(cur/prev-1)*100;vjTxt=(2027+jahr)+' gegenüber '+(2026+jahr)+(m0%12===0&&m1%12===11?'':' ('+monLabel(m0).slice(0,3)+'–'+monLabel(m1).slice(0,3)+')');}
   }
   $('kpis').innerHTML=
-    kpi('Umsatz gesamt (netto)',eur(umsatz),'Menge: '+zahl(summe(rows,I.menge))+' Stück · '+zahl(rows.length)+' Buchungen')+
-    kpi('Veränderung zum Vorjahr',vj===null?'–':(vj>=0?'+':'')+pct(vj,2),vjTxt,vj===null?'':(vj>=0?'pos':'neg'))+
+    kpi('Umsatz gesamt (netto)',eur(umsatz,0),'Menge: '+zahl(summe(rows,I.menge))+' Stück · '+zahl(rows.length)+' Buchungen')+
+    kpi('Veränderung zum Vorjahr',vj===null?'–':(vj>=0?'+':'')+pct(vj,1),vjTxt,vj===null?'':(vj>=0?'pos':'neg'))+
     kpi('Anzahl Kunden',zahl(kunden),'mit Umsatz im Filter')+
     kpi('Anzahl Produkte',zahl(prods),'mit Umsatz im Filter')+
-    kpi('Ø Umsatz je Kunde',eur(kunden?umsatz/kunden:0),'Umsatz ÷ Kunden')+
-    kpi('Marge',eur(marge),umsatz?pct(marge/umsatz*100)+' vom Umsatz':'',marge<0?'neg':'pos');
+    kpi('Ø Umsatz je Kunde',eur(kunden?umsatz/kunden:0,0),'Umsatz ÷ Kunden')+
+    kpi('Marge',eur(marge,0),umsatz?pct(marge/umsatz*100)+' vom Umsatz':'',marge<0?'neg':'pos');
   const w=$('warn');
-  if(marge<0){w.hidden=false;w.innerHTML=`<b>Auffälligkeit:</b> Die Fertigungskosten (${eur(kosten)}) liegen im gewählten Filter über dem Umsatz (${eur(umsatz)}). Marge = Umsatz − Fertigungskosten = ${eur(marge)}; bei ${zahl(negB)} von ${zahl(rows.length)} Buchungen ist die Marge negativ.`;}else w.hidden=true;
+  if(marge<0){w.hidden=false;w.innerHTML=`<b>Auffälligkeit:</b> Die Fertigungskosten gesamt (${eur(kosten,0)}) liegen im gewählten Filter über dem Umsatz (${eur(umsatz,0)}). Marge = Umsatz − Fertigungskosten gesamt = ${eur(marge,0)}; bei ${zahl(negB)} von ${zahl(rows.length)} Buchungen ist die Marge negativ.`;}else w.hidden=true;
   $('treffer').textContent=zahl(rows.length)+' von '+zahl(R.length)+' Buchungen';
 
   zeitChart($('zeit'),rows,S.von,S.bis);
@@ -172,20 +173,20 @@ function render(){
   const bg=gruppiere(rows,I.bereich).sort((a,b)=>b.umsatz-a.umsatz);
   bars($('bereich'),bg.map(o=>({l:D.dims.bereich[o.key],v:o.umsatz,c:PAL[o.key%PAL.length]})),'var(--primaer)',v=>eur(v,0));
   const zg=gruppiere(rows,I.zul).sort((a,b)=>b.umsatz-a.umsatz).slice(0,10);
-  $('zul').innerHTML=zg.length?`<table><thead><tr><th>Zulieferer</th><th>Buchungen</th><th>Umsatz</th><th>Kosten</th><th>Marge</th></tr></thead><tbody>`+
+  $('zul').innerHTML=zg.length?`<div class="tw"><table><thead><tr><th>Zulieferer</th><th>Buchungen</th><th>Umsatz</th><th>Fertigungskosten gesamt</th><th>Marge</th></tr></thead><tbody>`+
     zg.map(o=>{const m=o.umsatz-o.kosten;return `<tr><td>${esc(D.dims.zulieferer[o.key])}</td><td>${zahl(o.n)}</td><td>${eur(o.umsatz)}</td><td>${eur(o.kosten)}</td><td class="${m<0?'neg':''}">${eur(m)}</td></tr>`;}).join('')+
-    `</tbody></table><div class="u" style="margin-top:8px">${zahl(new Set(rows.map(r=>r[I.zul])).size)} Zulieferer mit Buchungen im Filter</div>`:'<div class="leer">Keine Daten im gewählten Filter</div>';
+    `</tbody></table></div><div class="u" style="margin-top:8px">${zahl(new Set(rows.map(r=>r[I.zul])).size)} Zulieferer mit Buchungen im Filter</div>`:'<div class="leer">Keine Daten im gewählten Filter</div>';
   $('kosten').innerHTML=`<div class="bar"><span class="n">Umsatz</span><span class="t"><span class="f" style="display:block;width:100%;background:var(--primaer)"></span></span><span class="v">${eur(umsatz,0)}</span></div>`+
     `<div class="bar"><span class="n">Fertigungskosten gesamt</span><span class="t"><span class="f" style="display:block;width:${umsatz?Math.min(100,kosten/umsatz*100):0}%;background:var(--akzent)"></span></span><span class="v">${eur(kosten,0)}</span></div>`+
     `<div class="u" style="margin-top:8px">Kosten = ${umsatz?pct(kosten/umsatz*100):'–'} des Umsatzes · Summe der sechs Kostenarten je Buchung</div>`;
-  $('sub').textContent='Zeitraum '+monLabel(S.von)+' – '+monLabel(S.bis)+' · Umsatz netto in EUR · Stand der Kennzahlen: '+D.ref.erzeugt;
-  $('foot').textContent='Quelle: model/kennzahlen.json und data/clean (Sternschema Umsatz · Datum · Produkt · Kunde · Stadt). Alle Beträge in Euro, netto.';
+  $('sub').textContent='Zeitraum '+monLabel(S.von)+' – '+monLabel(S.bis)+' · Umsatz netto in EUR · Stand: '+D.ref.erzeugt;
+  $('foot').textContent='Quelle: Vertriebsdaten (bereinigtes Datenmodell), Stand '+D.ref.erzeugt+'. Alle Beträge in Euro, netto. Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.';
 }
 
 function init(){
   renderFilter();
-  $('fVon').onchange=e=>{S.von=+e.target.value;render();renderFilter();};
-  $('fBis').onchange=e=>{S.bis=+e.target.value;render();renderFilter();};
+  $('fVon').onchange=e=>{S.von=+e.target.value;if(S.bis<S.von)S.bis=S.von;renderFilter();render();};
+  $('fBis').onchange=e=>{S.bis=+e.target.value;if(S.von>S.bis)S.von=S.bis;renderFilter();render();};
   $('fBereich').onchange=e=>{S.bereich=+e.target.value;if(S.produkt>=0&&S.bereich>=0&&D.prodBereich[S.produkt]!==S.bereich)S.produkt=-1;renderFilter();render();};
   $('fLand').onchange=e=>{S.land=+e.target.value;render();};
   $('fProdukt').onchange=e=>{S.produkt=+e.target.value;render();};
