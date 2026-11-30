@@ -37,7 +37,7 @@ Stand: 30.11.2026 · Quelle: 9 Rohdateien in `/data/raw` (Projektordner)
 - Primärschlüssel eindeutig in allen Tabellen: True
 - Dimensionselemente ohne Umsatz (verwaist): {'stadt': 0, 'produkt': 0, 'kunde': 0, 'zulieferer': 0}
 - Datumsbereich: 20270101 bis 20281231 (2027 und 2028 – liegt vom Prüfdatum aus in der Zukunft, ggf. Planzahlen)
-- Fertigungskosten (Summe aller sechs Kostenarten) betragen 122 % des Umsatzes – höher als der Umsatz. Einheit/Bezug der Kosten unklar (offene Frage 6).
+- Fertigungskosten (Summe aller sechs Kostenarten) betragen 122 % des Umsatzes – höher als der Umsatz. Marge = Umsatz − Fertigungskosten ist damit negativ (Auffälligkeit, siehe Annahme 6).
 - `Land.pdf` vollständig gegen den PDF-Text abgeglichen (8 Länder, ID/Name identisch). `Fertigung.accdb`: Zeilenzahl (1.000) = Umsatz; alle 1.000 Werte von `fertigungskosten` und `energiekosten` stimmen bitgenau mit den Rohbytes der Datei überein (Reader-Kontrolle); alle Zulieferer-IDs gültig.
 
 ## 3. Hierarchien (geprüft, nicht vorausgesetzt)
@@ -49,12 +49,12 @@ Stand: 30.11.2026 · Quelle: 9 Rohdateien in `/data/raw` (Projektordner)
 
 ## 4. Annahmen und offene Fragen
 
-1. **Umsatz = Spalte `Gesamt-Investitionen`** (Umsatz.xlsx). Die Spalte heißt anders als die Tabelle; es gibt keinen Hinweis auf Netto/Brutto oder Währung. Annahme: **Nettoumsatz in EUR**. Der Wert liegt zwischen 40% und 90% von Menge × Listenpreis (Rabatt/Konditionen angenommen). **Bitte bestätigen.**
+1. **Umsatz = Spalte `Gesamt-Investitionen`** (Umsatz.xlsx). Die Spalte heißt anders als die Tabelle; es gibt keinen Hinweis auf Netto/Brutto oder Währung. Annahme: **Nettoumsatz in EUR – von Fabio bestätigt (30.11.2026)**. Der Wert liegt zwischen 40% und 90% von Menge × Listenpreis (Rabatt/Konditionen angenommen).
 2. Datum liegt in `Datum.xlsx` je Umsatz-ID vor (1:1). Daraus wird `datum` als Dimension (Schlüssel `datum_id` = JJJJMMTT) gebildet; die Umsatz-ID bleibt als Fakten-Schlüssel erhalten.
 3. Nur zwei Jahre (2027, 2028): Veränderung zum Vorjahr existiert nur für 2028 bzw. dessen Quartale/Monate.
 4. Zuliefererbewertungen (1–10) und Fertigungskennzahlen (Auslastung, Ausschuss in %) sind unveränderte Rohwerte; Auslastung/Ausschuss sind ganzzahlig.
 5. Zulieferernamen enthalten Sonderzeichen (z. B. Bhāratīya …); in CSV/Excel als UTF-8 erhalten.
-6. Fertigungskosten (je Umsatzbuchung) werden nicht vom Umsatz abgezogen (keine Marge), sondern als eigene Kennzahlen geführt: Summe liegt über dem Umsatz, Einheit/Bezug nicht belegt. **Bitte klären**, ob es Stückkosten (× Menge) oder Gesamtkosten sind.
+6. Fertigungskosten sind Gesamtkosten je Buchung in EUR (von Fabio bestätigt). **Marge = Umsatz − Fertigungskosten.** Sie ist gesamt negativ (Kosten 122 % des Umsatzes) und bei vielen Einzelbuchungen negativ – Auffälligkeit, die in allen Deliverables benannt wird, nicht als Datenfehler behandelt. Zahlen: `kennzahlen.json` → `marge`.
 
 ## 5. Verworfene / nicht zuordenbare Zeilen
 

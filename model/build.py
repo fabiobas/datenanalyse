@@ -88,7 +88,8 @@ def main():
     kz = {
         'meta': {
             'erzeugt': datetime.date.today().strftime('%d.%m.%Y'),
-            'waehrung': 'EUR', 'umsatzdefinition': 'Spalte Gesamt-Investitionen der Rohdatei Umsatz.xlsx (Annahme: Nettoumsatz in EUR; siehe model/datenqualitaet.md, offene Frage 1)',
+            'waehrung': 'EUR', 'umsatzdefinition': 'Spalte Gesamt-Investitionen der Rohdatei Umsatz.xlsx; Nettoumsatz in EUR (bestätigt von Fabio am 30.11.2026)',
+            'fertigungskosten_definition': 'Gesamtkosten je Buchung in EUR (bestätigt von Fabio am 30.11.2026); marge = umsatz - fertigungskosten_gesamt',
             'zeitraum_von': x['datum_id'].min().item(), 'zeitraum_bis': x['datum_id'].max().item(),
             'zeilen_umsatz': int(len(u)),
         },
@@ -108,6 +109,10 @@ def main():
         'je_produkt': je_produkt, 'je_kunde': je_kunde,
         'je_kundenklasse': tabelle('kundenklasse', ['kundenklasse']),
         'je_zulieferer': [{k: (v.item() if hasattr(v, 'item') else v) for k, v in r.items()} for r in je_zul.to_dict('records')],
+        'marge': {'definition': 'Umsatz minus Fertigungskosten gesamt (alle sechs Kostenarten)', 'marge': round(tot - kosten['gesamt'], 4),
+                  'marge_pct_vom_umsatz': round((tot - kosten['gesamt']) / tot * 100, 4),
+                  'buchungen_mit_negativer_marge': int((x['umsatz'] < x[kosten_cols].sum(axis=1)).sum()),
+                  'auffaelligkeit': 'Gesamtmarge ist negativ: die Fertigungskosten übersteigen den Umsatz'},
         'fertigung': {'kosten': kosten, 'durchschnitt_maschinenauslastung_pct': round(float(f['maschinenauslastung'].mean()), 4),
                       'durchschnitt_produktionsausschuss_pct': round(float(f['produktionsausschuss'].mean()), 4),
                       'kosten_in_pct_vom_umsatz': round(kosten['gesamt'] / tot * 100, 4)},
@@ -134,7 +139,7 @@ def main():
           '- Primärschlüssel eindeutig in allen Tabellen: ' + str(all(m[n][n + "_id"].is_unique for n in laden.TABELLEN)),
           f'- Dimensionselemente ohne Umsatz (verwaist): {unused}',
           '- Datumsbereich: ' + f'{x["datum_id"].min()} bis {x["datum_id"].max()} (2027 und 2028 – liegt vom Prüfdatum aus in der Zukunft, ggf. Planzahlen)',
-          f'- Fertigungskosten (Summe aller sechs Kostenarten) betragen {kosten["gesamt"]/tot*100:.0f} % des Umsatzes – höher als der Umsatz. Einheit/Bezug der Kosten unklar (offene Frage 6).',
+          f'- Fertigungskosten (Summe aller sechs Kostenarten) betragen {kosten["gesamt"]/tot*100:.0f} % des Umsatzes – höher als der Umsatz. Marge = Umsatz − Fertigungskosten ist damit negativ (Auffälligkeit, siehe Annahme 6).',
           '- `Land.pdf` vollständig gegen den PDF-Text abgeglichen (8 Länder, ID/Name identisch). `Fertigung.accdb`: Zeilenzahl (1.000) = Umsatz; alle 1.000 Werte von `fertigungskosten` und `energiekosten` stimmen bitgenau mit den Rohbytes der Datei überein (Reader-Kontrolle); alle Zulieferer-IDs gültig.',
           '', '## 3. Hierarchien (geprüft, nicht vorausgesetzt)', '',
           f'- **Stadt → Land: gilt.** Jede Stadt hat genau ein Land (max. {stadt_land}); 71 Städte, 8 Länder.',
@@ -142,12 +147,12 @@ def main():
           f'- **Produkt → Zulieferer / Fertigung: gilt NICHT.** Zulieferer und Fertigungskosten hängen an der Umsatzbuchung (`fertigung.umsatz_id`, 1:1), nicht am Produkt. Je Produkt kommen {int(zul_je_prod.min())}–{int(zul_je_prod.max())} verschiedene Zulieferer vor.',
           f'- Kunde → Stadt: keine Hierarchie. Ein Kunde kauft in bis zu {int(kunde_stadt.max())} Städten (Ø {kunde_stadt.mean():.1f}); der Ort im Kundennamen ist kein Schlüssel. Kunde hat nur die Klasse A/B/C.',
           '', '## 4. Annahmen und offene Fragen', '',
-          f'1. **Umsatz = Spalte `Gesamt-Investitionen`** (Umsatz.xlsx). Die Spalte heißt anders als die Tabelle; es gibt keinen Hinweis auf Netto/Brutto oder Währung. Annahme: **Nettoumsatz in EUR**. Der Wert liegt zwischen {preis.faktor.min():.0%} und {preis.faktor.max():.0%} von Menge × Listenpreis (Rabatt/Konditionen angenommen). **Bitte bestätigen.**',
+          f'1. **Umsatz = Spalte `Gesamt-Investitionen`** (Umsatz.xlsx). Die Spalte heißt anders als die Tabelle; es gibt keinen Hinweis auf Netto/Brutto oder Währung. Annahme: **Nettoumsatz in EUR – von Fabio bestätigt (30.11.2026)**. Der Wert liegt zwischen {preis.faktor.min():.0%} und {preis.faktor.max():.0%} von Menge × Listenpreis (Rabatt/Konditionen angenommen).',
           '2. Datum liegt in `Datum.xlsx` je Umsatz-ID vor (1:1). Daraus wird `datum` als Dimension (Schlüssel `datum_id` = JJJJMMTT) gebildet; die Umsatz-ID bleibt als Fakten-Schlüssel erhalten.',
           '3. Nur zwei Jahre (2027, 2028): Veränderung zum Vorjahr existiert nur für 2028 bzw. dessen Quartale/Monate.',
           '4. Zuliefererbewertungen (1–10) und Fertigungskennzahlen (Auslastung, Ausschuss in %) sind unveränderte Rohwerte; Auslastung/Ausschuss sind ganzzahlig.',
           '5. Zulieferernamen enthalten Sonderzeichen (z. B. Bhāratīya …); in CSV/Excel als UTF-8 erhalten.',
-          '6. Fertigungskosten (je Umsatzbuchung) werden nicht vom Umsatz abgezogen (keine Marge), sondern als eigene Kennzahlen geführt: Summe liegt über dem Umsatz, Einheit/Bezug nicht belegt. **Bitte klären**, ob es Stückkosten (× Menge) oder Gesamtkosten sind.',
+          '6. Fertigungskosten sind Gesamtkosten je Buchung in EUR (von Fabio bestätigt). **Marge = Umsatz − Fertigungskosten.** Sie ist gesamt negativ (Kosten 122 % des Umsatzes) und bei vielen Einzelbuchungen negativ – Auffälligkeit, die in allen Deliverables benannt wird, nicht als Datenfehler behandelt. Zahlen: `kennzahlen.json` → `marge`.',
           '', '## 5. Verworfene / nicht zuordenbare Zeilen', '', 'Keine.']
     open(laden.ROOT / 'model' / 'datenqualitaet.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('ok', n_unz, tot, je_jahr, top3)

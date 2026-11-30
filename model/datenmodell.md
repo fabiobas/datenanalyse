@@ -28,7 +28,7 @@ Sternschema mit Fakt **umsatz** (1.000 Zeilen, Granularität: eine Umsatzbuchung
 | zulieferer | zusätzliche Dimension | zulieferer_id | – | 55 |
 | fertigung | Kosten, 1:1 zu umsatz | fertigung_id | umsatz_id, zulieferer_id | 1.000 |
 
-Messgrößen in `umsatz`: `umsatz` (= Rohspalte „Gesamt-Investitionen“, EUR, Annahme netto), `menge`.
+Messgrößen in `umsatz`: `umsatz` (= Rohspalte „Gesamt-Investitionen“, **netto, EUR – bestätigt**), `menge`.
 `datum` enthält zusätzlich jahr, quartal, monat, monatsname, jahr_quartal, jahr_monat, kalenderwoche, wochentag.
 
 ## Abweichungen von den Erwartungen (Details: datenqualitaet.md)
@@ -40,3 +40,8 @@ Messgrößen in `umsatz`: `umsatz` (= Rohspalte „Gesamt-Investitionen“, EUR,
 
 ## Kennzahlen
 `model/kennzahlen.json` (Erzeugung: `python model/build.py`). Gesamtumsatz 390.364,24 €, 2028 gegenüber 2027 +4,48 %, Top 3 Produkte: Prozess-Filtration-Systeme, Werkzeugfolie, Frontscheibenklebstoff.
+
+## Festgelegte Definitionen (bestätigt von Fabio, 30.11.2026)
+- Umsatz ist netto und in EUR.
+- Fertigungskosten sind Gesamtkosten je Buchung in EUR.
+- Marge = Umsatz − Fertigungskosten (gesamt). Sie ist negativ und wird als Auffälligkeit ausgewiesen (`kennzahlen.json` → `marge`).

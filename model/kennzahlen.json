@@ -2,7 +2,8 @@
  "meta": {
   "erzeugt": "30.11.2026",
   "waehrung": "EUR",
-  "umsatzdefinition": "Spalte Gesamt-Investitionen der Rohdatei Umsatz.xlsx (Annahme: Nettoumsatz in EUR; siehe model/datenqualitaet.md, offene Frage 1)",
+  "umsatzdefinition": "Spalte Gesamt-Investitionen der Rohdatei Umsatz.xlsx; Nettoumsatz in EUR (bestätigt von Fabio am 30.11.2026)",
+  "fertigungskosten_definition": "Gesamtkosten je Buchung in EUR (bestätigt von Fabio am 30.11.2026); marge = umsatz - fertigungskosten_gesamt",
   "zeitraum_von": 20270101,
   "zeitraum_bis": 20281231,
   "zeilen_umsatz": 1000
@@ -2649,6 +2650,13 @@
    "zuliefererbewertung_fremdmaterial": 2
   }
  ],
+ "marge": {
+  "definition": "Umsatz minus Fertigungskosten gesamt (alle sechs Kostenarten)",
+  "marge": -86183.0677,
+  "marge_pct_vom_umsatz": -22.0776,
+  "buchungen_mit_negativer_marge": 746,
+  "auffaelligkeit": "Gesamtmarge ist negativ: die Fertigungskosten übersteigen den Umsatz"
+ },
  "fertigung": {
   "kosten": {
    "fertigungskosten": 250004.2585,
