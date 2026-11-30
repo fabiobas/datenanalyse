@@ -118,7 +118,7 @@ kachel(sl, 3.7, 1.7, 2.9, '+' + stil.prozent(G['veraenderung_vorjahr_pct']), 'Um
 kachel(sl, 6.8, 1.7, 2.9, f'{G["anzahl_kunden"]} / {G["anzahl_produkte"]}', 'Kunden / Produkte')
 kachel(sl, 9.9, 1.7, 2.9, stil.eur(M['marge'], 0), f'Marge ({stil.prozent(M["marge_pct_vom_umsatz"])} vom Umsatz)', 'negativ')
 top_b, top_l = K['je_bereich'][0], K['je_land'][0]
-text(sl, 0.6, 6.45, 12.1, 0.5, 'Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.', size=13, color='akzent', bold=True)
+text(sl, 0.6, 6.45, 12.1, 0.5, 'Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.', size=13, color='text', bold=True)
 bullets(sl, 0.6, 3.5, 12.1, 2.9, [
     f'Wachstum: {stil.eur(J27["umsatz"], 0)} (2027) auf {stil.eur(J28["umsatz"], 0)} (2028).',
     f'Größte Anteile: {top_b["bereich"]} ({stil.prozent(top_b["anteil_pct"])}) und {K["je_bereich"][1]["bereich"]} ({stil.prozent(K["je_bereich"][1]["anteil_pct"])}); {top_l["land"]} ist mit {stil.prozent(top_l["anteil_pct"])} der größte Markt (Anteile am Gesamtumsatz).',
@@ -135,7 +135,8 @@ cd.add_series('2027', [q['umsatz'] for q in Q[:4]]); cd.add_series('2028', [q['u
 ch = sl.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.6), Inches(1.7), Inches(7.6), Inches(5.1), cd).chart
 stil_chart(ch, True, 13); farbe_serien(ch, [F['sekundaer'], F['primaer']])
 ch.plots[0].has_data_labels = True; dl = ch.plots[0].data_labels
-dl.number_format, dl.number_format_is_linked, dl.font.size = '#,##0 "€"', False, Pt(11)
+dl.number_format, dl.number_format_is_linked, dl.font.size = '#,##0 "€"', False, Pt(10)
+ch.plots[0].gap_width, ch.plots[0].overlap = 80, -25
 ch.value_axis.has_major_gridlines = False; ch.value_axis.visible = False
 text(sl, 8.6, 1.8, 4.2, 0.4, 'Veränderung zum Vorjahresquartal', size=16, bold=True, color='primaer')
 for i, q in enumerate(Q[4:]):
@@ -234,7 +235,7 @@ sl = folie(f'Auffällig: Die Fertigungskosten betragen {stil.prozent(K["fertigun
     f'Kosten {stil.eur(C["gesamt"], 0)}, Marge {stil.eur(M["marge"], 0)}. {M["buchungen_mit_negativer_marge"]} von {stil.zahl(G["anzahl_buchungen"])} Buchungen sind negativ, '
     f'bei {neg_z} von {len(FZ)} Zulieferern liegen die Kosten über dem Umsatz. Offene Frage: Sind die Kosten vollständig und periodengerecht zugeordnet? '
     f'Durchschnittliche Maschinenauslastung {stil.prozent(K["fertigung"]["durchschnitt_maschinenauslastung_pct"])}, Produktionsausschuss {stil.prozent(K["fertigung"]["durchschnitt_produktionsausschuss_pct"])}.', 9)
-kos = [('Kostenart Fertigung', C['fertigungskosten']), ('Energie', C['energiekosten']), ('Gemeinkosten', C['gemeinkosten']),
+kos = [('Kostenart Fertigungsprozess', C['fertigungskosten']), ('Energie', C['energiekosten']), ('Gemeinkosten', C['gemeinkosten']),
        ('Material', C['materialkosten']), ('Qualität', C['qualitaetskosten']), ('Instandhaltung', C['instandhaltungskosten'])]
 cd = CategoryChartData(); cd.categories = ['Umsatz', 'Fertigungskosten gesamt']
 cd.add_series('Betrag', [G['umsatz'], C['gesamt']])
@@ -243,7 +244,7 @@ balken(sl, 0.6, 4.2, 5.6, 2.7, [n for n, _ in kos], [v for _, v in kos], serie='
 kachel(sl, 6.6, 1.8, 3.0, stil.eur(M['marge'], 0), f'Marge ({stil.prozent(M["marge_pct_vom_umsatz"])})', 'negativ')
 kachel(sl, 9.8, 1.8, 3.0, f'{M["buchungen_mit_negativer_marge"]} von {stil.zahl(G["anzahl_buchungen"])}', 'Buchungen mit negativer Marge', 'negativ')
 bullets(sl, 6.6, 3.5, 6.2, 3.4, [
-    f'Die Kostenart Fertigung allein beträgt {stil.eur(C["fertigungskosten"], 0)}; die fünf übrigen Kostenarten liegen je zwischen {stil.eur(min(v for n, v in kos[1:]), 0)} und {stil.eur(max(v for n, v in kos[1:]), 0)}.',
+    f'Die Kostenart Fertigungsprozess allein beträgt {stil.eur(C["fertigungskosten"], 0)}; die fünf übrigen Kostenarten liegen je zwischen {stil.eur(min(v for n, v in kos[1:]), 0)} und {stil.eur(max(v for n, v in kos[1:]), 0)}.',
     f'Bei {neg_z} von {len(FZ)} Zulieferern übersteigen die Kosten den Umsatz: das Problem ist flächendeckend, kein Einzelfall.',
     f'Maschinenauslastung Ø {stil.prozent(K["fertigung"]["durchschnitt_maschinenauslastung_pct"])}, Ausschuss Ø {stil.prozent(K["fertigung"]["durchschnitt_produktionsausschuss_pct"])}.'], size=15)
 
@@ -259,7 +260,7 @@ spalten = [('Erkenntnisse', 'primaer', [f'Umsatz {stil.eur(G["umsatz"], 0)}, 202
                                         f'Marge {stil.eur(M["marge"], 0)}']),
            ('Empfehlungen', 'positiv', ['Fertigungskosten und Zuordnung zu Buchungen prüfen', 'Kosten je Zulieferer prüfen und Abweichungen klären',
                                         f'Südkorea-Abhängigkeit beobachten ({stil.prozent(L[0]["anteil_pct"])})', 'Kleinstkunden (Flop-10) nach Aufwand bewerten']),
-           ('Offene Punkte', 'akzent', ['Sind die Daten 2027/2028 Plan- oder Istwerte?', 'Sind die Fertigungskosten vollständig und periodengerecht?', 'Saisonmuster erst mit weiteren Jahren belastbar'])]
+           ('Offene Punkte', 'akzent', ['Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.', 'Sind die Fertigungskosten vollständig und periodengerecht?', 'Saisonmuster erst mit weiteren Jahren belastbar'])]
 for i, (h, f, items) in enumerate(spalten):
     x = 0.6 + i * 4.1
     rect(sl, x, 1.8, 3.9, 0.07, f); text(sl, x, 1.95, 3.9, 0.5, h, size=20, bold=True, color=f)
