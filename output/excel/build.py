@@ -48,7 +48,7 @@ f_grau = F(font_color=C['text_hell'], italic=True)
 f_warn = F(bold=True, font_color=C['negativ'], bg_color='#FBEAE8', text_wrap=True, valign='top', border=1, border_color=C['negativ'])
 f_hinweis = F(bg_color=C['flaeche'], text_wrap=True, valign='top', border=1, border_color=C['linie'])
 FMT = {'eur': stil.XL_EUR, 'zahl': stil.XL_ZAHL, 'pct': '0.00%', 'datum': stil.XL_DATUM, 'dez': '#,##0.0',
-       'pct1': '0.00" %"', 'id': '0', 'text': None}
+       'id': '0', 'text': None}
 _fc = {}
 def fmt(kind, **kw):
     key = (kind, tuple(sorted(kw.items())))
@@ -127,7 +127,9 @@ for n in TABELLEN:
     for j, c in enumerate(ALLE[n]):
         w = BREIT.get(c) or max(12, min(30, len(c) + 4))
         ws.set_column(j, j, w)
-    if n == 'fertigung': ws.write_comment('D1', 'Nur eine Kostenart (Fertigungsprozess), nicht die Gesamtsumme. Gesamtsumme: Spalte kosten_gesamt.')
+    if n == 'fertigung': ws.write_comment('D1', 'Kostenart Fertigungsprozess, nicht die Gesamtsumme. Gesamtsumme: Spalte kosten_gesamt.')
+    if n == 'umsatz':
+        j = ALLE[n].index('marge'); ws.conditional_format(1, j, N[n], j, {'type': 'cell', 'criteria': '<', 'value': 0, 'format': wb.add_format({'font_color': C['negativ']})})
     ws.set_row(0, 32); ws.freeze_panes(1, 1)
 
 # ---------------------------------------------------------------- Kennzahlen
@@ -135,7 +137,7 @@ ws = ws_k
 ws.set_column('A:A', 44); ws.set_column('B:B', 34); ws.set_column('C:N', 17)
 ws.hide_gridlines(2)
 ws.write('A1', 'Kennzahlen', f_titel)
-ws.write('A2', 'Alle Werte sind Excel-Formeln auf die Datenblätter (SUMIFS, COUNTIFS, INDEX/MATCH). Umsatz = netto in EUR. Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.', f_grau)
+ws.write('A2', 'Alle Werte werden per Formel aus den Datenblättern berechnet. Umsatz = netto in EUR. Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen.', f_grau)
 CHECK = []   # (Zelle, Sollwert aus kennzahlen.json, Beschreibung)
 row = 3
 
@@ -156,6 +158,15 @@ def wf(r, c, formel, soll, kind, **kw):
     if soll is not None: CHECK.append((cell(r, c), soll))
 
 UMS = R('umsatz', 'umsatz'); G = K['gesamt']; M = K['marge']; FE = K['fertigung']
+
+def auff_formel():
+    """Auffaelligkeitstext als Formel (Zahlen aus Zellen, FIXED = Zahlenformat der Excel-Sprache)."""
+    return ('=IF(' + pos['marge'] + '<0,"Auffälligkeit: Die Fertigungskosten übersteigen den Umsatz. Marge "&FIXED(' + pos['marge'] + ',2)&" € ("&FIXED(' + pos['margep'] + '*100,2)&" % vom Umsatz), bei "&'
+            + pos['neg'] + '&" von "&' + pos['buch'] + '&" Buchungen negativ.","Keine negative Gesamtmarge.")')
+
+def auff_text():
+    return (f"Auffälligkeit: Die Fertigungskosten übersteigen den Umsatz. Marge {stil.zahl(M['marge'], 2)} € ({stil.zahl(M['marge_pct_vom_umsatz'], 2)} % vom Umsatz), bei "
+            f"{M['buchungen_mit_negativer_marge']} von {G['anzahl_buchungen']} Buchungen negativ.")
 
 # 1 Gesamt
 h2('1  Gesamtkennzahlen'); kopf(['Kennzahl', 'Hinweis', 'Wert'])
@@ -180,9 +191,11 @@ gz('marge', 'Marge (Umsatz − Fertigungskosten)', 'AUFFÄLLIGKEIT: negativ', f"
 gz('margep', 'Marge in % vom Umsatz', '', f"={pos['marge']}/{pos['umsatz']}", M['marge_pct_vom_umsatz'] / 100, 'pct')
 gz('kostp', 'Fertigungskosten in % vom Umsatz', '', f"={pos['fk']}/{pos['umsatz']}", FE['kosten_in_pct_vom_umsatz'] / 100, 'pct')
 gz('neg', 'Buchungen mit negativer Marge', '', f'=COUNTIF({R("umsatz","marge")},"<0")', M['buchungen_mit_negativer_marge'], 'zahl')
-gz('auslast', 'Ø Maschinenauslastung', 'in %', f"=AVERAGE({R('fertigung','maschinenauslastung')})", FE['durchschnitt_maschinenauslastung_pct'], 'pct1')
-gz('ausschuss', 'Ø Produktionsausschuss', 'in %', f"=AVERAGE({R('fertigung','produktionsausschuss')})", FE['durchschnitt_produktionsausschuss_pct'], 'pct1')
-ws.merge_range(row, 0, row, 5, 'Auffälligkeit: ' + M['auffaelligkeit'] + f" – Marge {stil.eur(M['marge'])} ({stil.prozent(M['marge_pct_vom_umsatz'])} vom Umsatz), bei {M['buchungen_mit_negativer_marge']} von {G['anzahl_buchungen']} Buchungen negativ.", f_warn)
+gz('auslast', 'Ø Maschinenauslastung', 'Mittelwert aller Buchungen', f"=AVERAGE({R('fertigung','maschinenauslastung')})/100", FE['durchschnitt_maschinenauslastung_pct'] / 100, 'pct')
+gz('ausschuss', 'Ø Produktionsausschuss', 'Mittelwert aller Buchungen', f"=AVERAGE({R('fertigung','produktionsausschuss')})/100", FE['durchschnitt_produktionsausschuss_pct'] / 100, 'pct')
+ws.merge_range(row, 0, row, 5, '', f_warn)
+ws.write_formula(row, 0, auff_formel(), f_warn, auff_text())
+auff_ref = '$A$' + str(row + 1)
 ws.set_row(row, 34); row += 2
 
 # 2 Zeitverlauf
@@ -213,12 +226,14 @@ ws.write_formula(vj_row, 2, f"={cell(jahr_first + len(K['je_jahr']) - 1, 3)}", f
 zeit_abschnitt('3  Umsatz je Quartal', K['je_quartal'], 'jahr_quartal', lambda z: f'"{int(z[:4]) - 1}{z[4:]}"')
 zeit_abschnitt('4  Umsatz je Monat', K['je_monat'], 'jahr_monat', lambda z: f'"{int(z[:4]) - 1}{z[4:]}"')
 
+ID_LBL = lambda k: k.replace('_id', '').capitalize() + '-ID'
+
 # 5ff Dimensionen
 def dim_abschnitt(nr, titel, daten, id_key, dim_tab, name_spalte, name_key, umsatz_fk, extras=(), anteil=True):
     """extras: Liste (Ueberschrift, json-key, formel(idzelle)->str, kind)."""
     global row
     h2(f'{nr}  {titel}')
-    kopf([id_key, name_key.capitalize()] + [e[0] for e in extras] + ['Umsatz', 'Menge', 'Buchungen', 'Anteil am Umsatz'])
+    kopf([ID_LBL(id_key), name_key.capitalize()] + [e[0] for e in extras] + ['Umsatz', 'Menge', 'Buchungen', 'Anteil am Umsatz'])
     first = row; n = len(extras)
     for d in daten:
         ws.write(row, 0, d[id_key], fmt('id', align='left'))
@@ -283,9 +298,10 @@ rang(14, 'Flop 10 Kunden (niedrigster Umsatz)', K['flop10_kunden'], kf, kl, kc, 
 # Zulieferer und Fertigung
 h2('15  Umsatz und Fertigungskosten je Zulieferer')
 KO = ['fertigungskosten', 'energiekosten', 'gemeinkosten', 'materialkosten', 'qualitaetskosten', 'instandhaltungskosten']
-KOLBL = {'fertigungskosten': 'Kostenart Fertigungsprozess'}
-lbl = lambda k: KOLBL.get(k, k.replace('kosten', '-kosten').capitalize())
-kopf(['zulieferer_id', 'Zulieferer', 'Umsatz'] + [lbl(k) for k in KO] + ['Fertigungskosten gesamt', 'Bewertung Vormaterial', 'Bewertung Fremdmaterial'])
+KOLBL = {'fertigungskosten': 'Kostenart Fertigungsprozess', 'energiekosten': 'Energiekosten', 'gemeinkosten': 'Gemeinkosten',
+         'materialkosten': 'Materialkosten', 'qualitaetskosten': 'Qualitätskosten', 'instandhaltungskosten': 'Instandhaltungskosten'}
+lbl = lambda k: KOLBL[k]
+kopf(['Zulieferer-ID', 'Zulieferer', 'Umsatz'] + [lbl(k) for k in KO] + ['Fertigungskosten gesamt', 'Bewertung Vormaterial', 'Bewertung Fremdmaterial'])
 zf = row
 for d in K['je_zulieferer']:
     ws.write(row, 0, d['zulieferer_id'], fmt('id', align='left')); z = cell(row, 0)
@@ -314,6 +330,8 @@ for k in KO + ['gesamt']:
     wf(row, 3, f"={cell(row,2)}/{pos['fk']}", FE['kosten'][k] / FE['kosten']['gesamt'], 'pct')
     wf(row, 4, f"={cell(row,2)}/{pos['umsatz']}", FE['kosten'][k] / G['umsatz'], 'pct'); row += 1
 ws.freeze_panes(3, 0)
+f_rot = wb.add_format({'font_color': C['negativ'], 'bold': True})
+for z in (pos['marge'], pos['margep']): ws.conditional_format(z, {'type': 'cell', 'criteria': '<', 'value': 0, 'format': f_rot})
 
 # ---------------------------------------------------------------- Datenmodell
 ws = ws_dm; ws.hide_gridlines(2)
@@ -369,15 +387,15 @@ ws.write('A2', 'Excel-Arbeitsmappe zum Datenmodell', f_grau)
 rows = [
  ('Stand', K['meta']['erzeugt']),
  ('Zeitraum', f"{stil.datum(__import__('datetime').datetime.strptime(str(K['meta']['zeitraum_von']), '%Y%m%d'))} bis {stil.datum(__import__('datetime').datetime.strptime(str(K['meta']['zeitraum_bis']), '%Y%m%d'))} (nur 2027 und 2028)"),
- ('Quelle', 'Neun Rohdateien (Bereich, Datum, Fertigung, Kunde, Land, Produkt, Stadt, Umsatz, Zulieferer), bereinigt in data/clean; Zahlen laut model/kennzahlen.json.'),
+ ('Quelle', 'Neun Rohdateien (Bereich, Datum, Fertigung, Kunde, Land, Produkt, Stadt, Umsatz, Zulieferer), bereinigt und zu einem Datenmodell verknüpft. Alle Kennzahlen stimmen mit der zentralen Kennzahlen-Quelle des Projekts überein.'),
  ('Währung', f"{K['meta']['waehrung']}"),
- ('Umsatzdefinition', K['meta']['umsatzdefinition']),
- ('Fertigungskosten', K['meta']['fertigungskosten_definition']),
+ ('Umsatzdefinition', 'Nettoumsatz in EUR. Definition bestätigt (30.11.2026).'),
+ ('Fertigungskosten', 'Gesamtkosten je Buchung in EUR (alle sechs Kostenarten). Marge = Umsatz − Fertigungskosten gesamt. Definition bestätigt (30.11.2026).'),
  ('Aufbau', 'Info → Datenmodell → Kennzahlen (Formeln) → je ein Blatt pro Tabelle (formatierte Excel-Tabelle, Filter in der Kopfzeile).'),
  ('Berechnete Spalten', 'In den Blättern umsatz und fertigung sind Spalten mit hellblauer Kopfzeile Formeln (Jahr, Quartal, Monat, Land, Bereich, Kundenklasse, Fertigungskosten gesamt, Marge). Sie ermöglichen die Auswertung im Blatt Kennzahlen.'),
- ('Datenqualität', 'Alle Fremdschlüssel finden ihre Dimension (0 nicht zuordenbare Zeilen, keine Zeile verworfen). Details: model/datenqualitaet.md.'),
+ ('Datenqualität', 'Alle Schlüsselbeziehungen sind vollständig: 0 nicht zuordenbare Zeilen, keine Zeile verworfen (Prüfung im Blatt Datenmodell).'),
  ('Plan/Ist', 'Datenzeitraum 2027–2028; ob es sich um Plan- oder Istwerte handelt, ist noch offen. Veränderung zum Vorjahr existiert nur für 2028.'),
- ('Begriff Fertigungskosten', 'Fertigungskosten gesamt = Summe aller sechs Kostenarten je Buchung (Spalte kosten_gesamt). Die Spalte fertigungskosten in der Tabelle fertigung ist nur EINE Kostenart (Kosten Fertigungsprozess) und nicht die Gesamtsumme.'),
+ ('Begriff Fertigungskosten', 'Fertigungskosten gesamt = Summe aller sechs Kostenarten je Buchung (Spalte kosten_gesamt). Die Spalte fertigungskosten im Blatt fertigung ist nur eine Kostenart (Kostenart Fertigungsprozess) und nicht die Gesamtsumme.'),
 ]
 r = 3
 for a, b in rows:
@@ -385,7 +403,7 @@ for a, b in rows:
     ws.set_row(r, 18 * (1 + len(b) // 95)); r += 1
 r += 1
 ws.write(r, 0, 'Auffälligkeit', F(bold=True, font_color=C['negativ'], valign='top'))
-ws.write(r, 1, f"{M['auffaelligkeit']}. Marge gesamt {stil.eur(M['marge'])} ({stil.prozent(M['marge_pct_vom_umsatz'])} vom Umsatz); bei {M['buchungen_mit_negativer_marge']} von {G['anzahl_buchungen']} Buchungen negativ. Kein Datenfehler, sondern als Befund zu behandeln.", f_warn)
+ws.write_formula(r, 1, '=Kennzahlen!' + auff_ref + '&" Kein Datenfehler, sondern ein Befund."', f_warn, auff_text() + ' Kein Datenfehler, sondern ein Befund.')
 ws.set_row(r, 52)
 ws.activate()
 
